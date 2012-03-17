@@ -1,0 +1,38 @@
+User-Contributed Plugins 
+------------------------
+
+The following is a list of plugins contributed by users of spacefm.
+
+**USE AT YOUR OWN RISK!** It is your responsibility to evaluate the safety and applicability to your purposes of all plugins here. To preview the contents of a plugin, extract the tar.gz file and open each file it contains in a text editor. Or, install or copy the plugin in SpaceFM and use Design Mode to see the command or script the plugin uses before running it.
+
+***Please contribute!*** If you've created a custom command in SpaceFM that you think others might find useful, you can export the command as a plugin, host the file somewhere (google [free file hosting](http://www.google.com/#&q=free+file+hosting)), and add a link to it below. Click Edit above to edit this page (just signup with github to edit this wiki).  Please copy/paste the Example Plugin entry below, then edit the copy to contain your plugin's details. Also, please give your plugin a descriptive name. Thanks for contributing!
+
+Example Plugin Name 
+-------------------
+This is an example description of a plugin. Please copy this example entry, then edit this text to contain a short overview of the plugin's function - let us know exactly what it does, what purpose it's intended for, and how to contact the author (recommended). If you need more than a few lines, please include a link to a web page for this plugin, or you can add a page to this wiki for your plugin and link to it here.
+
+**Requirements:** List any dependencies or other requirements of your plugin here
+
+**Download:** Provide a download link for your plugin file here. Please give the plugin file a unique filename which contains your nickname.
+
+trile7's Trash Plugin 
+------------
+This plugin has 3 parts: Trash, Trash-restore, and Trash-empty.  
+Trash plugin moves selected file to $HOME/.local/share/Trash/files folder and a file with the same filename plus the extension .trashinfo containing the filepath and deletion date is created in the $HOME/.local/share/Trash/info folder. When this plugin is run for the first time, it creates a trash preference file in spacefm plugin-data directory. This file specifies the maximum file size that can be moved to trash can. By default, max file size is 1000000000 (1GB). <span style="background-color: #ffffff;">To find the path of the trash preference file, in spacefm with nothing selected, run this plugin.</span>  
+Trash-restore plugin restores file to its original location.  
+Trash-empty plugin removes all files in the trashcan.
+
+By default, Trash plugin is configured to be visible everywhere except $HOME/.local/share/Trash. Trash-restore is configured to be visible only in $HOME/.local/share/Trash/files. Trash-empty are configured to be visible in $HOME/.local/share/Trash.
+
+**Requirements:** None.
+
+**Download:** [here](https://docs.google.com/open?id=0B3JpxAw5CAeuakRKVEtBRmRUUGF5OEd5OEM2OGZGZw) - Please send feedback to trile7 at gmail dot com. Thanks.
+
+trile7's Share via HTTP Server Plugin 
+-------------------------------------
+This plugin allows user to quickly share files/folders via http server. When the script is run for the first time, it creates a file call "sharerc" and a folder called "sharefolder" in spacefm plugin-data directory. The "sharerc" file contains port number that http server will be listening on, the prefer http server program, and the location of upload folder if support by the program. By default, it uses port 8000 but you can change it to whatever you want. When an item is share, the script creates a symbolic link to the item in the "sharefolder". Share items accumulate; so if you want to remove a share item, you must remove it from the "sharefolder". When a folder is shared, all subfolders are also shared.
+
+**Requirements:** [quickserve](http://xyne.archlinux.ca/projects/quickserve/|quickserve), python3, python2, or [webfs](http://linux.bytesex.org/misc/webfs.html)
+
+**Download:** [here](https://docs.google.com/open?id=0B3JpxAw5CAeuakRKVEtBRmRUUGF5OEd5OEM2OGZGZw) - Please send feedback to trile7 at gmail dot com. Thanks.
+
