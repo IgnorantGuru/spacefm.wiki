@@ -1,11 +1,10 @@
 **Welcome to the [SpaceFM Wiki](https://github.com/IgnorantGuru/spacefm/wiki/)**
 
-Project Links
--------------
-[Homepage](http://ignorantguru.github.com/spacefm/)  
-[User's Manual](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html)  
+Feel free to add your SpaceFM-related pages and content to this wiki (just signup for a free github account to do so).
+
+Also check out the [Homepage](http://ignorantguru.github.com/spacefm/), [User's Manual](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html), and [Downloads](https://github.com/IgnorantGuru/spacefm/tree/master/packages).
 
 Wiki Contents
 -------------
-[User-Contributed Plugins](https://github.com/IgnorantGuru/spacefm/wiki/plugins/)  
+[User-Contributed Plugins](https://github.com/IgnorantGuru/spacefm/wiki/plugins/) - download and share plugins
 
