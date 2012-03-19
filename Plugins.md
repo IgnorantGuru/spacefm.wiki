@@ -26,7 +26,7 @@ By default, Trash plugin is configured to be visible everywhere except $HOME/.lo
 
 **Requirements:** None.
 
-**Download:** [here](https://docs.google.com/open?id=0B3JpxAw5CAeuakRKVEtBRmRUUGF5OEd5OEM2OGZGZw) - Please send feedback to trile7 at gmail dot com. Thanks.
+**Download:** [here](http://www.box.com/s/724ec723e9c816e17820) - Please send feedback to trile7 at gmail dot com. Thanks.
 
 trile7's Share via HTTP Server Plugin 
 -------------------------------------
@@ -34,5 +34,4 @@ This plugin allows user to quickly share files/folders via http server. When the
 
 **Requirements:** [quickserve](http://xyne.archlinux.ca/projects/quickserve/|quickserve), python3, python2, or [webfs](http://linux.bytesex.org/misc/webfs.html)
 
-**Download:** [here](https://docs.google.com/open?id=0B3JpxAw5CAeuakRKVEtBRmRUUGF5OEd5OEM2OGZGZw) - Please send feedback to trile7 at gmail dot com. Thanks.
-
+**Download:** [here](http://www.box.com/s/724ec723e9c816e17820) - Please send feedback to trile7 at gmail dot com. Thanks.
