@@ -38,7 +38,7 @@ Update 2012/03/21: Add Open-Trashcan plugin
 
 **Requirements:** None.
 
-**Download:** [here](http://code.google.com/p/bashscripts/downloads/detail?name=Trash_v0.3.spacefm-plugin.tar.gz&can=2&q=) - Please send feedback to trile7 at gmail dot com. Thanks.
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/detail?name=Trash_v0.3.spacefm-plugin.tar.gz&can=2&q=) or [Trash](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash), [Trash restore](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-restore), [Trash empty](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-empty), and [Open Trashcan](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-open) - Please send feedback to trile7 at gmail dot com. Thanks.
 
 trile7's Share via HTTP Server Plugin 
 -------------------------------------
