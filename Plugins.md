@@ -38,7 +38,7 @@ Update 2012/03/21: Add Open-Trashcan plugin
 
 **Requirements:** None.
 
-**Download:** [here](http://code.google.com/p/bashscripts/downloads/list) - Please send feedback to trile7 at gmail dot com. Thanks.
+**Download:** [here](http://code.google.com/p/bashscripts/downloads/detail?name=Trash_v0.3.spacefm-plugin.tar.gz&can=2&q=) - Please send feedback to trile7 at gmail dot com. Thanks.
 
 trile7's Share via HTTP Server Plugin 
 -------------------------------------
@@ -46,7 +46,7 @@ This plugin allows user to quickly share files/folders via http server. When the
 
 **Requirements:** [quickserve](http://xyne.archlinux.ca/projects/quickserve/|quickserve), python3, python2, or [webfs](http://linux.bytesex.org/misc/webfs.html)
 
-**Download:** [here](http://code.google.com/p/bashscripts/downloads/list) - Please send feedback to trile7 at gmail dot com. Thanks.
+**Download:** [here](http://code.google.com/p/bashscripts/downloads/detail?name=Share-via-HTTP_v0.3.spacefm-plugin.tar.gz&can=2&q=) - Please send feedback to trile7 at gmail dot com. Thanks.
 
 Cdemu Plugin
 ------------
