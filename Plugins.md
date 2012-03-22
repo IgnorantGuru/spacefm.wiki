@@ -17,7 +17,7 @@ This is an example description of a plugin. Please copy this example entry, then
 
 trile7's Trash Plugin 
 ------------
-This plugin has 4 parts: Trash, Trash restore, Trash empty, and Open Trashcan.
+This plugin has 4 parts: [Trash](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash), [Trash restore](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-restore), [Trash empty](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-empty), and [Open Trashcan](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-open).
 
 Trash plugin moves selected file to $HOME/.local/share/Trash/files folder and a file with the same filename plus the extension .trashinfo containing the filepath and deletion date is created in the $HOME/.local/share/Trash/info folder. When this plugin is run for the first time, it creates a trash preference file in spacefm plugin-data directory. This file specifies the maximum file size that can be moved to trash can. By default, max file size is 1000000000 (1GB). To find the path of the trash preference file, in spacefm with nothing selected, run this plugin.  
 
@@ -46,7 +46,7 @@ This plugin allows user to quickly share files/folders via http server. When the
 
 **Requirements:** [quickserve](http://xyne.archlinux.ca/projects/quickserve/|quickserve), python3, python2, or [webfs](http://linux.bytesex.org/misc/webfs.html)
 
-**Download:** [here](http://code.google.com/p/bashscripts/downloads/detail?name=Share-via-HTTP_v0.3.spacefm-plugin.tar.gz&can=2&q=) - Please send feedback to trile7 at gmail dot com. Thanks.
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/detail?name=Share-via-HTTP_v0.3.spacefm-plugin.tar.gz&can=2&q=) or [script](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/share-via-http-server) - Please send feedback to trile7 at gmail dot com. Thanks.
 
 Cdemu Plugin
 ------------
