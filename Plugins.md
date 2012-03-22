@@ -17,12 +17,15 @@ This is an example description of a plugin. Please copy this example entry, then
 
 trile7's Trash Plugin 
 ------------
-This plugin has 3 parts: Trash, Trash-restore, and Trash-empty.  
+This plugin has 4 parts: Trash, Trash restore, Trash empty, and Open Trashcan.
+
 Trash plugin moves selected file to $HOME/.local/share/Trash/files folder and a file with the same filename plus the extension .trashinfo containing the filepath and deletion date is created in the $HOME/.local/share/Trash/info folder. When this plugin is run for the first time, it creates a trash preference file in spacefm plugin-data directory. This file specifies the maximum file size that can be moved to trash can. By default, max file size is 1000000000 (1GB). To find the path of the trash preference file, in spacefm with nothing selected, run this plugin.  
 
 Trash-restore plugin restores file to its original location.  
 
 Trash-empty plugin removes all files in the trashcan.
+
+Open-Trashcan plugin opens $HOME/.local/share/Trash/files folder.
 
 Recommendation:
 * Trash plugin context should be configured to be visible everywhere except $HOME/.local/share/Trash. 
@@ -31,10 +34,11 @@ Recommendation:
 * Assign Trash to "Del" keyboard shortcut and Delete (permanently) to "Shift+Del" or "F8" keyboard shortcut
 
 Update 2012/03/19: Move plugins to submenu, so only one file needs to be downloaded and installed
+Update 2012/03/21: Add Open-Trashcan plugin
 
 **Requirements:** None.
 
-**Download:** [here](http://www.box.com/s/724ec723e9c816e17820) - Please send feedback to trile7 at gmail dot com. Thanks.
+**Download:** [here](http://code.google.com/p/bashscripts/downloads/list) - Please send feedback to trile7 at gmail dot com. Thanks.
 
 trile7's Share via HTTP Server Plugin 
 -------------------------------------
@@ -42,7 +46,7 @@ This plugin allows user to quickly share files/folders via http server. When the
 
 **Requirements:** [quickserve](http://xyne.archlinux.ca/projects/quickserve/|quickserve), python3, python2, or [webfs](http://linux.bytesex.org/misc/webfs.html)
 
-**Download:** [here](http://www.box.com/s/724ec723e9c816e17820) - Please send feedback to trile7 at gmail dot com. Thanks.
+**Download:** [here](http://code.google.com/p/bashscripts/downloads/list) - Please send feedback to trile7 at gmail dot com. Thanks.
 
 Cdemu Plugin
 ------------
