@@ -54,9 +54,9 @@ Please send feedback to trile7 at gmail dot com. Thanks.
 
 Cdemu Plugin
 ------------
-Mounts images with cdemu via right-click submenu. Checks for free cdemu-devices, so we can have multiple images mounted. "Umount ..." unmounts the image file(s) **and** unloads the cdemu-device(s). I have made "system" the default bus-type, you can change it in the scripts (BUSTYPE var at the top).
+Mounts images with cdemu via right-click submenu. Checks for free cdemu-devices, so we can have multiple images mounted. "Umount ..." unmounts the image file(s) **and** unloads the cdemu-device(s). I have made "system" the default D-BUS type, you can change it via the submenu too.
 
-**Requirements:** cdemu, awk, sed
+**Requirements:** cdemu, awk, sed, Xdialog/zenity
 
 **Download:** [sourceforge tarball](https://sourceforge.net/projects/spacefm-cdemu) or [raw scripts on github] (https://github.com/hasufell/spacefm-cdemu-plugin)
 
