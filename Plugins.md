@@ -48,7 +48,9 @@ This plugin allows user to quickly share files/folders via http server. When the
 
 **Requirements:** [quickserve](http://xyne.archlinux.ca/projects/quickserve/|quickserve), python3, python2, or [webfs](http://linux.bytesex.org/misc/webfs.html)
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list?saved=1&ts=1332537345) or [script](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/share-via-http-server)
+Update 2012/30/23: add open sharefolder command
+
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list?saved=1&ts=1332537345) or [share](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/share-via-http-server), [open share](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/open-sharefolder)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
