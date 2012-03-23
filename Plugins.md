@@ -61,3 +61,13 @@ Mounts images with cdemu via right-click submenu. Checks for free cdemu-devices,
 **Download:** [sourceforge tarball](https://sourceforge.net/projects/spacefm-cdemu) or [raw scripts on github] (https://github.com/hasufell/spacefm-cdemu-plugin)
 
 **Installation:** Extract the tarball and use the file **cdemu.spacefm-plugin.tar.gz** as a regular plugin-file. Alternatively just use the code-snippet from github.
+
+trile7's Open with Plugin 
+-------------------------------------
+This plugin allows user to open file(s) with any command in the user's $PATH via dmenu
+
+**Requirements:** [dmenu](http://tools.suckless.org/dmenu)
+
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/detail?name=Open-with_v0.2.spacefm-plugin.tar.gz&can=2&q=) or [script](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/open-with/open-with)
+
+Please send feedback to trile7 at gmail dot com. Thanks.
