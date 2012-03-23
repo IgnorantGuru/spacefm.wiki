@@ -38,7 +38,7 @@ Update 2012/03/21: Add Open-Trashcan plugin
 
 **Requirements:** None.
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/detail?name=Trash_v0.3.spacefm-plugin.tar.gz&can=2&q=) or [Trash](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash), [Trash restore](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-restore), [Trash empty](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-empty), and [Open Trashcan](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-open) 
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list?saved=1&ts=1332537345) or [Trash](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash), [Trash restore](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-restore), [Trash empty](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-empty), and [Open Trashcan](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-open) 
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
@@ -48,7 +48,7 @@ This plugin allows user to quickly share files/folders via http server. When the
 
 **Requirements:** [quickserve](http://xyne.archlinux.ca/projects/quickserve/|quickserve), python3, python2, or [webfs](http://linux.bytesex.org/misc/webfs.html)
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/detail?name=Share-via-HTTP_v0.3.spacefm-plugin.tar.gz&can=2&q=) or [script](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/share-via-http-server)
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list?saved=1&ts=1332537345) or [script](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/share-via-http-server)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
@@ -68,6 +68,6 @@ This plugin allows user to open file(s) with any command in the user's $PATH via
 
 **Requirements:** [dmenu](http://tools.suckless.org/dmenu)
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/detail?name=Open-with_v0.2.spacefm-plugin.tar.gz&can=2&q=) or [script](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/open-with/open-with)
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list?saved=1&ts=1332537345) or [script](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/open-with/open-with)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
