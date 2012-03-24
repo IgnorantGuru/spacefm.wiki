@@ -28,17 +28,19 @@ Trash-empty plugin removes all files in the trashcan.
 Open-Trashcan plugin opens $HOME/.local/share/Trash/files folder.
 
 Recommendation:
+
 * Trash plugin context should be configured to be visible everywhere except $HOME/.local/share/Trash. 
 * Trash-restore plugin context should be configured to be visible only in $HOME/.local/share/Trash/files
 * Trash-empty plugin context should be configured to be visible in $HOME/.local/share/Trash.
 * Assign Trash to "Del" keyboard shortcut and Delete (permanently) to "Shift+Del" or "F8" keyboard shortcut
 
 Update 2012/03/19: Move plugins to submenu, so only one file needs to be downloaded and installed
+
 Update 2012/03/21: Add Open-Trashcan plugin
 
 **Requirements:** None.
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list?saved=1&ts=1332537345) or [Trash](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash), [Trash restore](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-restore), [Trash empty](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-empty), and [Open Trashcan](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-open) 
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or [Trash](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash), [Trash restore](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-restore), [Trash empty](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-empty), and [Open Trashcan](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-open) 
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
@@ -50,7 +52,7 @@ This plugin allows user to quickly share files/folders via http server. When the
 
 Update 2012/30/23: add open sharefolder command
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list?saved=1&ts=1332537345) or [share](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/share-via-http-server), [open share](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/open-sharefolder)
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or [share](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/share-via-http-server), [open share](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/open-sharefolder)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
@@ -70,6 +72,6 @@ This plugin allows user to open file(s) with any command in the user's $PATH via
 
 **Requirements:** [dmenu](http://tools.suckless.org/dmenu)
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list?saved=1&ts=1332537345) or [script](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/open-with/open-with)
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or [script](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/open-with/open-with)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
