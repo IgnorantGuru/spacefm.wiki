@@ -25,42 +25,33 @@ This is an example description of a plugin. Please copy this example entry, then
 
 trile7's Trash Plugin 
 ------------
-This plugin has 4 parts: [Trash](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash), [Trash restore](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-restore), [Trash empty](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-empty), and [Open Trashcan](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-open).
+**Feature:**
 
-Trash plugin moves selected file to $HOME/.local/share/Trash/files folder and a file with the same filename plus the extension .trashinfo containing the filepath and deletion date is created in the $HOME/.local/share/Trash/info folder. When this plugin is run for the first time, it creates a trash preference file in spacefm plugin-data directory. This file specifies the maximum file size that can be moved to trash can. By default, max file size is 1000000000 (1GB). To find the path of the trash preference file, in spacefm with nothing selected, run this plugin.  
-
-Trash-restore plugin restores file to its original location.  
-
-Trash-empty plugin removes all files in the trashcan.
-
-Open-Trashcan plugin opens $HOME/.local/share/Trash/files folder.
+- Move items to "trashcan"
+- Restore items from "trashcan"
+- Define maximum item size to move to "trashcan"
+- Empty "trashcan"
 
 Recommendation:
 
-* Trash plugin context should be configured to be visible everywhere except $HOME/.local/share/Trash. 
-* Trash-restore plugin context should be configured to be visible only in $HOME/.local/share/Trash/files
-* Trash-empty plugin context should be configured to be visible in $HOME/.local/share/Trash.
 * Assign Trash to "Del" keyboard shortcut and Delete (permanently) to "Shift+Del" or "F8" keyboard shortcut
-
-Update 2012/03/19: Move plugins to submenu, so only one file needs to be downloaded and installed
-
-Update 2012/03/21: Add Open-Trashcan plugin
 
 **Requirements:** None.
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or [Trash](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash), [Trash restore](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-restore), [Trash empty](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-empty), and [Open Trashcan](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-open) 
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [Trash](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash), [Trash restore](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-restore), [Trash empty](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-empty), [Trash open](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-open), and [Trash file info](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-fileinfo)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
 trile7's Share via HTTP Server Plugin 
 -------------------------------------
-This plugin allows user to quickly share files/folders via http server. When the script is run for the first time, it creates a file call "sharerc" and a folder called "sharefolder" in spacefm plugin-data directory. The "sharerc" file contains port number that http server will be listening on, the prefer http server program, and the location of upload folder if support by the program. By default, it uses port 8000 but you can change it to whatever you want. When an item is share, the script creates a symbolic link to the item in the "sharefolder". Share items accumulate; so if you want to remove a share item, you must remove it from the "sharefolder". When a folder is shared, all subfolders are also shared.
+**Feature:**
 
-**Requirements:** [quickserve](http://xyne.archlinux.ca/projects/quickserve/|quickserve), python3, python2, or [webfs](http://linux.bytesex.org/misc/webfs.html)
+- Quickly share an item via a simple HTTP server.
+- If quickserve is used, file can be uploaded to server.
 
-Update 2012/30/23: add open sharefolder command
+**Requirements:** [quickserve](http://xyne.archlinux.ca/projects/quickserve), python3, python2, or [webfs](http://linux.bytesex.org/misc/webfs.html)
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or [share](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/share-via-http-server), [open share](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/open-sharefolder)
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [Share](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/share-via-http-server), [Share open](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/open-sharefolder)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
@@ -76,10 +67,13 @@ Mounts images with cdemu via right-click submenu. Checks for free cdemu-devices,
 
 trile7's Open with Plugin 
 -------------------------------------
-This plugin allows user to open file(s) with any command in the user's $PATH via dmenu
+**Feature:**
+
+- Open selected item with any command in user's $PATH
+- Command launcher if nothing is selected
 
 **Requirements:** [dmenu](http://tools.suckless.org/dmenu)
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or [script](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/open-with/open-with)
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Script: [Open with](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/open-with/open-with)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
