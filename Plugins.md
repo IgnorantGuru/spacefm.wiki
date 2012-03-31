@@ -97,7 +97,9 @@ A simple renaming plugin for files/folders with two options - to add an .ext or 
 
 **Requirements:** sed. Runs in a terminal and prompts for input.
 
-**Download:** [tar.xz](http://www.dpb.org.uk/spacefm-plugins/Rename.spacefm-plugin.tar.xz)
+**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/Rename.spacefm-plugin.tar.xz)
+
+Feedback/suggestions to fabertawe, please see archive for contact details etc.
 
 ClamAV Scan
 -----------
@@ -105,7 +107,9 @@ Scan the selected files/folders with ClamAV, the open source (GPL) antivirus eng
 
 **Requirements:** clamav
 
-**Download:** [tar.xz](http://www.dpb.org.uk/spacefm-plugins/ClamAV-Scan.spacefm-plugin.tar.xz)
+**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/ClamAV-Scan.spacefm-plugin.tar.xz)
+
+Feedback/suggestions to fabertawe, please see archive for contact details etc.
 
 Video Convert to
 ----------------
@@ -113,7 +117,9 @@ Convert to a number of handy formats such as MP4 for mobile phone, Xvid and DVD 
 
 **Requirements:** mencoder, ffmpeg
 
-**Download:** [tar.xz](http://www.dpb.org.uk/spacefm-plugins/Video-Convert-to.spacefm-plugin.tar.xz)
+**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/Video-Convert-to.spacefm-plugin.tar.xz)
+
+Feedback/suggestions to fabertawe, please see archive for contact details etc.
 
 GPG Tools
 ---------
@@ -121,4 +127,6 @@ Encrypt/decrypt the selected files/folders with gpg.
 
 **Requirements:** an already existing gpg/gpg2 environment with a default key.
 
-**Download:** [tar.xz](http://www.dpb.org.uk/spacefm-plugins/GPG-Tools.spacefm-plugin.tar.xz)
+**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/GPG-Tools.spacefm-plugin.tar.xz)
+
+Feedback/suggestions to fabertawe, please see archive for contact details etc.
