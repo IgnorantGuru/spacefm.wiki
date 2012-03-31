@@ -130,3 +130,20 @@ Encrypt/decrypt the selected files/folders with gpg.
 **Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/GPG-Tools.spacefm-plugin.tar.xz)
 
 Feedback/suggestions to fabertawe, please see archive for contact details.
+
+trile7's Image Operations Plugin 
+-------------------------------------
+**Feature:**
+
+- Convert images to PDF
+- Resize images
+- Convert images format
+- Image information
+- Image slideshow
+- Set wallpaper
+
+**Requirements:** Imagemagick
+
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [image format](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-operations/image-format), [image info](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-operations/image-info), [image to pdf](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-operations/image-pdf), [image resize](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-operations/image-resize), [image slideshow](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-operations/slideshow), and [set as wallpaper](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-operations/wallpaper)
+
+Please send feedback to trile7 at gmail dot com. Thanks.
