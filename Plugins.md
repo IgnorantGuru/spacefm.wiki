@@ -77,3 +77,16 @@ trile7's Open with Plugin
 **Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Script: [Open with](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/open-with/open-with)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
+
+trile7's PDFs Merge Plugin 
+-------------------------------------
+**Feature:**
+
+- Merge multipled PDF files to one
+- Automatically rename if specified filename already existed.
+
+**Requirements:** ghostscript
+
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Script: [pdfs merge](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/pdfs-merge/pdfs-merge)
+
+Please send feedback to trile7 at gmail dot com. Thanks.
