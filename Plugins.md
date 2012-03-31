@@ -90,3 +90,35 @@ trile7's PDFs Merge Plugin
 **Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Script: [pdfs merge](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/pdfs-merge/pdfs-merge)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
+
+Rename
+------
+A simple renaming plugin for files/folders with two options - to add an .ext or to add a count.
+
+**Requirements:** sed. Runs in a terminal and prompts for input.
+
+**Download:** [tar.xz](http://www.dpb.org.uk/spacefm-plugins/Rename.spacefm-plugin.tar.xz)
+
+ClamAV Scan
+-----------
+Scan the selected files/folders with ClamAV, the open source (GPL) antivirus engine.
+
+**Requirements:** clamav
+
+**Download:** [tar.xz](http://www.dpb.org.uk/spacefm-plugins/ClamAV-Scan.spacefm-plugin.tar.xz)
+
+Video Convert to
+----------------
+Convert to a number of handy formats such as MP4 for mobile phone, Xvid and DVD compliant MPG.
+
+**Requirements:** mencoder, ffmpeg
+
+**Download:** [tar.xz](http://www.dpb.org.uk/spacefm-plugins/Video-Convert-to.spacefm-plugin.tar.xz)
+
+GPG Tools
+---------
+Encrypt/decrypt the selected files/folders with gpg.
+
+**Requirements:** an already existing gpg/gpg2 environment with a default key.
+
+**Download:** [tar.xz](http://www.dpb.org.uk/spacefm-plugins/GPG-Tools.spacefm-plugin.tar.xz)
