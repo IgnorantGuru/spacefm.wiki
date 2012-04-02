@@ -141,9 +141,10 @@ trile7's Image Operations Plugin
 - Image information
 - Image slideshow
 - Set wallpaper
+- Rotate image
 
 **Requirements:** Imagemagick
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [image format](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-operations/image-format), [image info](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-operations/image-info), [image to pdf](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-operations/image-pdf), [image resize](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-operations/image-resize), [image slideshow](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-operations/slideshow), and [set as wallpaper](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-operations/wallpaper)
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [image format](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-format), [image info](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-info), [image to pdf](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-pdf), [image resize](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-resize), [image slideshow](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/slideshow), [set as wallpaper](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/wallpaper), and [rotate image](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-rotate)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
