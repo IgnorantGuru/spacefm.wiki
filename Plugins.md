@@ -78,16 +78,19 @@ trile7's Open with Plugin
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
-trile7's PDFs Merge Plugin 
+trile7's PDF Tools Plugin 
 -------------------------------------
 **Feature:**
 
-- Merge multipled PDF files to one
-- Automatically rename if specified filename already existed.
+- Merge multiple PDF files to one
+- Split PDF file to individual pages
+- Extract page or range of pages from a PDF file
+- Convert PDF to JPG
+- Convert PDF to text
 
 **Requirements:** ghostscript
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Script: [pdfs merge](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/pdfs-merge/pdfs-merge)
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Script: [pdf merge](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/pdf-tools/pdf-merge), [pdf split](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/pdf-tools/pdf-split), [pdf extract](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/pdf-tools/pdf-extract), [pdf to jpg](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/pdf-tools/pdf-jpg), and [pdf to text](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/pdf-tools/pdf-text)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
@@ -131,7 +134,7 @@ Encrypt/decrypt the selected files/folders with gpg.
 
 Feedback/suggestions to fabertawe, please see archive for contact details.
 
-trile7's Image Operations Plugin 
+trile7's Image Tools Plugin 
 -------------------------------------
 **Feature:**
 
