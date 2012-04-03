@@ -96,7 +96,7 @@ Please send feedback to trile7 at gmail dot com. Thanks.
 
 Rename
 ------
-A simple renaming plugin for files/folders with three options - to add a count, to add an .ext or to remove an extension.
+A renaming plugin for files/folders with three options - to add a count or to add or remove extensions.
 
 **Requirements:** sed. Runs in a terminal and prompts for input.
 
