@@ -23,6 +23,14 @@ This is an example description of a plugin. Please copy this example entry, then
 
 **Download:** Provide a download link for your plugin file here. Please give the plugin file a unique filename which contains your nickname.
 
+Corbeille-SpaceFM
+-----------------
+Corbeille-SpaceFM is a trash plugin compliant with the FreeDesktop.org Trash specification. Coded with speed in mind. It has multi-core support and can manage hundreds or thousands of files without suffering significant delays. It's shipped with 9 commands listed in a submenu named *Trash*: *Move to Trash*, *Restore*, *Delete Permanently*, *Go to Trash*, *Display Properties*, *Empty Trash*, *Limit the Size of the Trash*, *Delete Old Files* and *Delete Big Files*. For more details or to contact the author, see the documentation link below.
+
+**Requirements:** `coreutils` (it should already be installed for most people)
+
+**Download:** [see the Corbeille-SpaceFM documentation online](http://www.jpfleury.net/en/software/corbeille-spacefm.php)
+
 trile7's Trash Plugin 
 ------------
 **Feature:**
