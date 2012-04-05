@@ -23,46 +23,6 @@ This is an example description of a plugin. Please copy this example entry, then
 
 **Download:** Provide a download link for your plugin file here. Please give the plugin file a unique filename which contains your nickname.
 
-Corbeille-SpaceFM
------------------
-Corbeille-SpaceFM is a trash plugin compliant with the FreeDesktop.org Trash specification. Coded with speed in mind. It has multi-core support and can manage hundreds or thousands of files without suffering significant delays. It's shipped with 9 commands listed in a submenu named *Trash*: *Move to Trash*, *Restore*, *Delete Permanently*, *Go to Trash*, *Display Properties*, *Empty Trash*, *Limit the Size of the Trash*, *Delete Old Files* and *Delete Big Files*. For more details or to contact the author, see the documentation link below.
-
-**Requirements:** `coreutils` (it should already be installed for most people)
-
-**Download:** [see the Corbeille-SpaceFM documentation online](http://www.jpfleury.net/en/software/corbeille-spacefm.php)
-
-trile7's Trash Plugin 
-------------
-**Feature:**
-
-- Move items to "trashcan"
-- Restore items from "trashcan"
-- Define maximum item size to move to "trashcan"
-- Empty "trashcan"
-
-Recommendation:
-
-* Assign Trash to "Del" keyboard shortcut and Delete (permanently) to "Shift+Del" or "F8" keyboard shortcut
-
-**Requirements:** None.
-
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [Trash](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash), [Trash restore](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-restore), [Trash empty](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-empty), [Trash open](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-open), and [Trash file info](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-fileinfo)
-
-Please send feedback to trile7 at gmail dot com. Thanks.
-
-trile7's Share via HTTP Server Plugin 
--------------------------------------
-**Feature:**
-
-- Quickly share an item via a simple HTTP server.
-- If quickserve is used, file can be uploaded to server.
-
-**Requirements:** [quickserve](http://xyne.archlinux.ca/projects/quickserve), python3, python2, or [webfs](http://linux.bytesex.org/misc/webfs.html)
-
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [Share](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/share-via-http-server), [Share open](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/open-sharefolder)
-
-Please send feedback to trile7 at gmail dot com. Thanks.
-
 Cdemu Plugin
 ------------
 Mounts images with cdemu via right-click submenu. Checks for free cdemu-devices, so we can have multiple images mounted. "Umount ..." unmounts the image file(s) **and** unloads the cdemu-device(s). I have made "system" the default D-BUS type, you can change it via the submenu too.
@@ -72,6 +32,64 @@ Mounts images with cdemu via right-click submenu. Checks for free cdemu-devices,
 **Download:** [sourceforge tarball](https://sourceforge.net/projects/spacefm-cdemu) or [raw scripts on github] (https://github.com/hasufell/spacefm-cdemu-plugin)
 
 **Installation:** Extract the tarball and use the file **cdemu.spacefm-plugin.tar.gz** as a regular plugin-file. Alternatively just use the code-snippet from github.
+
+ClamAV Scan
+-----------
+Scan the selected files/folders with ClamAV, the open source (GPL) antivirus engine.
+
+**Requirements:** clamav
+
+**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/ClamAV-Scan.spacefm-plugin.tar.xz)
+
+Feedback/suggestions to fabertawe, please see the README for contact details and further info.
+
+Corbeille-SpaceFM
+-----------------
+Corbeille-SpaceFM is a trash plugin compliant with the FreeDesktop.org Trash specification. Coded with speed in mind. It has multi-core support and can manage hundreds or thousands of files without suffering significant delays. It's shipped with 9 commands listed in a submenu named *Trash*: *Move to Trash*, *Restore*, *Delete Permanently*, *Go to Trash*, *Display Properties*, *Empty Trash*, *Limit the Size of the Trash*, *Delete Old Files* and *Delete Big Files*. For more details or to contact the author, see the documentation link below.
+
+**Requirements:** `coreutils` (it should already be installed for most people)
+
+**Download:** [see the Corbeille-SpaceFM documentation online](http://www.jpfleury.net/en/software/corbeille-spacefm.php)
+
+GPG Tools
+---------
+Encrypt/decrypt the selected files/folders with gpg.
+
+**Requirements:** an already existing gpg/gpg2 environment with a default key.
+
+**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/GPG-Tools.spacefm-plugin.tar.xz)
+
+Feedback/suggestions to fabertawe, please see the README for contact details and further info.
+
+Rename
+------
+A renaming plugin for files/folders with three options - to add a count or to add or remove extensions.
+
+**Requirements:** sed. Runs in a terminal and prompts for input.
+
+**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/Rename-1.10.spacefm-plugin.tar.xz)
+
+Feedback/suggestions to fabertawe, please see the README for contact details and further info.
+
+**Update:** v.1.10 03-Apr-12 - major overhaul, new features, user configurable options, better error handling.
+
+trile7's Image Tools Plugin 
+-------------------------------------
+**Feature:**
+
+- Convert images to PDF
+- Resize images
+- Convert images format
+- Image information
+- Image slideshow
+- Set wallpaper
+- Rotate image
+
+**Requirements:** Imagemagick
+
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [image format](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-format), [image info](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-info), [image to pdf](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-pdf), [image resize](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-resize), [image slideshow](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/slideshow), [set as wallpaper](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/wallpaper), and [rotate image](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-rotate)
+
+Please send feedback to trile7 at gmail dot com. Thanks.
 
 trile7's Open with Plugin 
 -------------------------------------
@@ -102,27 +120,37 @@ trile7's PDF Tools Plugin
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
-Rename
-------
-A renaming plugin for files/folders with three options - to add a count or to add or remove extensions.
+trile7's Share via HTTP Server Plugin 
+-------------------------------------
+**Feature:**
 
-**Requirements:** sed. Runs in a terminal and prompts for input.
+- Quickly share an item via a simple HTTP server.
+- If quickserve is used, file can be uploaded to server.
 
-**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/Rename-1.10.spacefm-plugin.tar.xz)
+**Requirements:** [quickserve](http://xyne.archlinux.ca/projects/quickserve), python3, python2, or [webfs](http://linux.bytesex.org/misc/webfs.html)
 
-Feedback/suggestions to fabertawe, please see the README for contact details and further info.
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [Share](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/share-via-http-server), [Share open](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/share-via-http-server/open-sharefolder)
 
-**Update:** v.1.10 03-Apr-12 - major overhaul, new features, user configurable options, better error handling.
+Please send feedback to trile7 at gmail dot com. Thanks.
 
-ClamAV Scan
------------
-Scan the selected files/folders with ClamAV, the open source (GPL) antivirus engine.
+trile7's Trash Plugin 
+------------
+**Feature:**
 
-**Requirements:** clamav
+- Move items to "trashcan"
+- Restore items from "trashcan"
+- Define maximum item size to move to "trashcan"
+- Empty "trashcan"
 
-**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/ClamAV-Scan.spacefm-plugin.tar.xz)
+Recommendation:
 
-Feedback/suggestions to fabertawe, please see the README for contact details and further info.
+* Assign Trash to "Del" keyboard shortcut and Delete (permanently) to "Shift+Del" or "F8" keyboard shortcut
+
+**Requirements:** None.
+
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [Trash](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash), [Trash restore](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-restore), [Trash empty](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-empty), [Trash open](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-open), and [Trash file info](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-fileinfo)
+
+Please send feedback to trile7 at gmail dot com. Thanks.
 
 Video Convert to
 ----------------
@@ -133,31 +161,3 @@ Convert to a number of handy formats such as MP4 for mobile phone, Xvid and DVD 
 **Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/Video-Convert-to.spacefm-plugin.tar.xz)
 
 Feedback/suggestions to fabertawe, please see the README for contact details and further info.
-
-GPG Tools
----------
-Encrypt/decrypt the selected files/folders with gpg.
-
-**Requirements:** an already existing gpg/gpg2 environment with a default key.
-
-**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/GPG-Tools.spacefm-plugin.tar.xz)
-
-Feedback/suggestions to fabertawe, please see the README for contact details and further info.
-
-trile7's Image Tools Plugin 
--------------------------------------
-**Feature:**
-
-- Convert images to PDF
-- Resize images
-- Convert images format
-- Image information
-- Image slideshow
-- Set wallpaper
-- Rotate image
-
-**Requirements:** Imagemagick
-
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [image format](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-format), [image info](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-info), [image to pdf](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-pdf), [image resize](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-resize), [image slideshow](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/slideshow), [set as wallpaper](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/wallpaper), and [rotate image](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-rotate)
-
-Please send feedback to trile7 at gmail dot com. Thanks.
