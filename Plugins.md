@@ -23,6 +23,24 @@ This is an example description of a plugin. Please copy this example entry, then
 
 **Download:** Provide a download link for your plugin file here. Please give the plugin file a unique filename which contains your nickname.
 
+trile7's Batch Rename Plugin 
+-------------------------------------
+**Feature:**
+
+  - Rename multiple files and folders at once
+  - Change space to underscore and vice versa
+  - Change name to all uppercase or all lower case or uppercase just the first word
+  - Find and replace pattern in name
+  - Insert counter or character at specific position
+  - Remove number of characters at specific position
+  - Preview before commit change
+
+**Requirements:** none
+
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [rename](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/batch-rename/rename)
+
+Please send feedback to trile7 at gmail dot com. Thanks.
+
 Cdemu Plugin
 ------------
 Mounts images with cdemu via right-click submenu. Checks for free cdemu-devices, so we can have multiple images mounted. "Umount ..." unmounts the image file(s) **and** unloads the cdemu-device(s). I have made "system" the default D-BUS type, you can change it via the submenu too.
