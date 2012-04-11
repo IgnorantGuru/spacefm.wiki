@@ -79,18 +79,6 @@ Encrypt/decrypt the selected files/folders with gpg.
 
 Feedback/suggestions to fabertawe, please see the README for contact details and further info.
 
-Rename
-------
-A renaming plugin for files/folders with three options - to add a count or to add or remove extensions.
-
-**Requirements:** sed. Runs in a terminal and prompts for input.
-
-**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/Rename-1.10.spacefm-plugin.tar.xz)
-
-Feedback/suggestions to fabertawe, please see the README for contact details and further info.
-
-**Update:** v.1.10 03-Apr-12 - major overhaul, new features, user configurable options, better error handling.
-
 trile7's Image Tools Plugin 
 -------------------------------------
 **Feature:**
@@ -137,6 +125,28 @@ trile7's PDF Tools Plugin
 **Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Script: [pdf merge](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/pdf-tools/pdf-merge), [pdf split](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/pdf-tools/pdf-split), [pdf extract](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/pdf-tools/pdf-extract), [pdf to jpg](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/pdf-tools/pdf-jpg), and [pdf to text](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/pdf-tools/pdf-text)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
+
+Rename
+------
+A renaming plugin for files/folders with three options - to add a count or to add or remove extensions.
+
+**Requirements:** sed. Runs in a terminal and prompts for input.
+
+**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/Rename-1.10.spacefm-plugin.tar.xz)
+
+Feedback/suggestions to fabertawe, please see the README for contact details and further info.
+
+**Update:** v.1.10 03-Apr-12 - major overhaul, new features, user configurable options, better error handling.
+
+Send via Bluetooth
+------------------
+Sends the selected files via bluetooth to the target device.
+
+**Requirements:** blueman-sendto (part of blueman package)
+
+**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/Send-via-Bluetooth.spacefm-plugin.tar.xz)
+
+Feedback/suggestions to fabertawe, please see the README for contact details and further info.
 
 trile7's Share via HTTP Server Plugin 
 -------------------------------------
