@@ -35,7 +35,7 @@ trile7's Advance Find Plugin
   - Delete line matching pattern
   - Custom action on found items
 
-**Requirements:** none
+**Requirements:** coreutils, sed
 
 **Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [findtools](http://code.google.com/p/bashscripts/source/browse/trunk/findtools)
 
@@ -53,7 +53,7 @@ trile7's Batch Rename Plugin
   - Remove number of characters at specific position
   - Preview before commit change
 
-**Requirements:** none
+**Requirements:** coreutils
 
 **Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [rename](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/batch-rename/rename)
 
@@ -192,7 +192,7 @@ Recommendation:
 
 * Assign Trash to "Del" keyboard shortcut and Delete (permanently) to "Shift+Del" or "F8" keyboard shortcut
 
-**Requirements:** None.
+**Requirements:** coreutils
 
 **Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [Trash](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash), [Trash restore](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-restore), [Trash empty](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-empty), [Trash open](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-open), and [Trash file info](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-fileinfo)
 
