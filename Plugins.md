@@ -23,6 +23,24 @@ This is an example description of a plugin. Please copy this example entry, then
 
 **Download:** Provide a download link for your plugin file here. Please give the plugin file a unique filename which contains your nickname.
 
+trile7's Advance Find Plugin 
+-------------------------------------
+**Feature:**
+
+  - Find files and folders recursively by name, by size, or by last modified time.
+  - Find empty files and folders recursively
+  - Find string pattern in file content recursively
+  - Copy, move, or delete found items
+  - Change matching pattern to something else
+  - Delete line matching pattern
+  - Custom action on found items
+
+**Requirements:** none
+
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [findtools](http://code.google.com/p/bashscripts/source/browse/trunk/findtools)
+
+Please send feedback to trile7 at gmail dot com. Thanks.
+
 trile7's Batch Rename Plugin 
 -------------------------------------
 **Feature:**
