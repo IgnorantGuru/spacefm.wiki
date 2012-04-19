@@ -4,6 +4,8 @@ Feel free to add your SpaceFM-related pages and content to this wiki (just signu
 
 Also check out the [Homepage](http://ignorantguru.github.com/spacefm/), [User's Manual](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html), and [Downloads](https://github.com/IgnorantGuru/spacefm/tree/master/packages).
 
+The SpaceFM IRC channel is #spacefm on irc.freenode.net
+
 Wiki Contents
 -------------
 [User-Contributed Plugins](https://github.com/IgnorantGuru/spacefm/wiki/plugins/) - download and share plugins
