@@ -3,11 +3,7 @@ User-Contributed Plugins
 
 The following is a list of plugins contributed by users of spacefm.
 
-[Plugin Installation Instructions](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html#plugins-install)
-
-**IMPORTANT**:  Due to a problem in SpaceFM versions 0.7.2 and prior, copying an installed plugin to another menu may not copy all required plugin files.  To avoid this problem, run the following command (this only needs to be done one time, and only if using SpaceFM version <= 0.7.2):
-
-    mkdir -p ~/.config/spacefm/scripts
+[Read Plugin Installation Instructions](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html#plugins-install)
 
 **USE AT YOUR OWN RISK!** It is your responsibility to evaluate the safety and applicability to your purposes of all plugins here. To preview the contents of a plugin, extract the tar.gz file and open each file it contains in a text editor. Or, install or copy the plugin in SpaceFM and use Design Mode to see the command or script the plugin uses before running it.
 
