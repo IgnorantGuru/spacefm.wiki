@@ -203,3 +203,18 @@ Convert to a number of handy formats such as MP4 for mobile phone, Xvid and DVD 
 **Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/Video-Convert-to.spacefm-plugin.tar.xz)
 
 Feedback/suggestions to fabertawe, please see the README for contact details and further info.
+
+Compare by content 
+-------------------
+This tool intended to be used as a launcher of an external utility for file comparison by content. Diving into directories is not supported at the time. You can include in comparison all selected files from all panels.
+
+**Requirements:**
+* File - shell utility 'file', most likely you already have it "out of the box" in your OS distribution.
+* Meld - GUI application Meld, http://meldmerge.org/ (in fact it is not complex to replace it by any other utility). Often it is in official repositories for your system. For installation try _**sudo apt-get install meld**_ or _**yum install meld**_
+* BASH - this plugin in fact is a shell script.
+
+**Download:**
+https://github.com/alvesev/spacefm-plugins/blob/master/Compare-by-content-2012-04-23.spacefm-plugin.tar.gz
+Press "View raw" to start download. It is a Github feature for "binary" files.
+
+Feedback/suggestions may be sent via e-mail. The address please see the in file README available with plugin, or right click on menu item of installed plugin and choose help.
