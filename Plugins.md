@@ -214,8 +214,9 @@ This tool intended to be used as a launcher of an external utility for file comp
 * BASH - this plugin in fact is a shell script.
 
 **Download:**
-https://github.com/alvesev/spacefm-plugins/blob/master/Compare-by-content-2012-04-23.spacefm-plugin.tar.gz
+* Plugin - https://github.com/alvesev/spacefm-plugins/blob/master/Compare-by-content-2012-04-23.spacefm-plugin.tar.gz
 Press "View raw" to start download. It is a Github feature for "binary" files.
+* File hashes - https://github.com/alvesev/spacefm-plugins/blob/master/checksum.md5
 
 Feedback/suggestions may be sent via e-mail. The address please see the in file README available with plugin, or right click on menu item of installed plugin and choose help.
 
@@ -229,7 +230,8 @@ This is hash creator and checker for files. In fact this is a kind of launcher f
 * BASH - this plugin in fact is a shell script.
 
 **Download:**
-https://github.com/alvesev/spacefm-plugins/blob/master/Check-sum-2012-04-23.spacefm-plugin.tar.gz
+* Plugin - https://github.com/alvesev/spacefm-plugins/blob/master/Check-sum-2012-04-23.spacefm-plugin.tar.gz
 Press "View raw" to start download. It is a Github feature for "binary" files.
+* File hashes - https://github.com/alvesev/spacefm-plugins/blob/master/checksum.md5
 
 Feedback/suggestions may be sent via e-mail. The address please see the in file README available with plugin, or right click on menu item of installed plugin and choose help.
