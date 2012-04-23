@@ -218,3 +218,18 @@ https://github.com/alvesev/spacefm-plugins/blob/master/Compare-by-content-2012-0
 Press "View raw" to start download. It is a Github feature for "binary" files.
 
 Feedback/suggestions may be sent via e-mail. The address please see the in file README available with plugin, or right click on menu item of installed plugin and choose help.
+
+Check sum 
+-------------------
+This is hash creator and checker for files. In fact this is a kind of launcher for external utilities. This one - MD5 calculator. You may duplicate (see SpaceFM manual and it's copy-paste ability for menu items) entries of this plugin menu, replace MD5 utilities with sha256, for example, and you'll get a tool for other hash types. It is in my plans to add more hash types but not now.
+
+**Requirements:**
+* md5deep - utility for calculations of new hashes. 'md5deep' may be not installed. For installation do _**sudo apt-get install md5deep**_ or _**yum install md5deep**_
+* md5sum - utility for checking of already created hashes. Usually it is already on board on your system.
+* BASH - this plugin in fact is a shell script.
+
+**Download:**
+https://github.com/alvesev/spacefm-plugins/blob/master/Check-sum-2012-04-23.spacefm-plugin.tar.gz
+Press "View raw" to start download. It is a Github feature for "binary" files.
+
+Feedback/suggestions may be sent via e-mail. The address please see the in file README available with plugin, or right click on menu item of installed plugin and choose help.
