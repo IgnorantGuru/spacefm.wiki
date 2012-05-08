@@ -32,7 +32,7 @@ trile7's Mount Tools Plugin
   - Save network mounts in history for quick access
 
 **Dependencies**
-  Required: coreutils, procps-ng, grep, sudo, util-linux, bash
+  Required: mnttools
   Optional: yad - display trayicon
   Optional: lsof - list open files
   Optional: smbclient - browse and mount Samba/Windows network
