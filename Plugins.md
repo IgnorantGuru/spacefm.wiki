@@ -19,6 +19,30 @@ This is an example description of a plugin. Please copy this example entry, then
 
 **Download:** Provide a download link for your plugin file here. Please give the plugin file a unique filename which contains your nickname.
 
+trile7's Mount Tools Plugin 
+-------------------------------------
+**Feature:**
+
+  - Automount usb drive or sd card via udev rules
+  - Mount image file (i.e. iso, img, etc.)
+  - Browse and mount Samba/Windows share
+  - Mount SSH
+  - Mount FTP
+  - Mount devices on computer (i.e. optical disc, unmounted partition/drive, etc.)
+  - Save network mounts in history for quick access
+
+**Dependencies**
+  Required: coreutils, procps-ng, grep, sudo, util-linux, bash
+  Optional: yad - display trayicon
+  Optional: lsof - list open files
+  Optional: smbclient - browse and mount Samba/Windows network
+  Optional: sshfs - mount SSH
+  Optional: curlftpfs - mount FTP
+
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [mnttools](http://code.google.com/p/bashscripts/source/browse/trunk/mnttools)
+
+Please send feedback to trile7 at gmail dot com. Thanks.
+
 trile7's Advance Find Plugin 
 -------------------------------------
 **Feature:**
