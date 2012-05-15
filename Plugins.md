@@ -228,7 +228,7 @@ Convert to a number of handy formats such as MP4 for mobile phone, Xvid and DVD 
 
 Feedback/suggestions to fabertawe, please see the README for contact details and further info.
 
-Compare by content 
+Alv's Compare by content 
 -------------------
 This tool intended to be used as a launcher of an external utility for file comparison by content. Diving into directories is not supported at the time. You can include in comparison all selected files from all panels.
 
@@ -238,13 +238,13 @@ This tool intended to be used as a launcher of an external utility for file comp
 * BASH - plugin is a shell script, it depends on Bourne again shell syntax.
 
 **Download:**
-* Plugin - https://github.com/alvesev/spacefm-plugins/blob/master/Compare-by-content-2012-04-23.spacefm-plugin.tar.gz
+* Plugin - https://github.com/alvesev/spacefm-plugins/blob/master/Compare-by-content-2012-05-15.spacefm-plugin.tar.gz
 Press "View raw" to start download. "View raw" is a Github feature for not a text files.
 * File hashes - https://github.com/alvesev/spacefm-plugins/blob/master/checksum.md5
 
 Feedback/suggestions may be sent via e-mail. The address please see the in file README available with plugin, or right click on menu item of installed plugin and choose help.
 
-Check sum 
+Alv's  Check sum 
 -------------------
 This is hash creator and checker for files. In fact this is a kind of launcher for external utilities. This one - MD5 calculator. You may duplicate (see SpaceFM manual and it's copy-paste ability for menu items) entries of this plugin menu, replace MD5 utilities with sha256, for example, and you'll get a tool for other hash types. It is in my plans to add more hash types but not now.
 
@@ -256,13 +256,13 @@ Installation may be done via your system's package manager. For example do a com
 * BASH - plugin is a shell script, it depends on Bourne again shell syntax.
 
 **Download:**
-* Plugin - https://github.com/alvesev/spacefm-plugins/blob/master/Check-sum-2012-04-23.spacefm-plugin.tar.gz
+* Plugin - https://github.com/alvesev/spacefm-plugins/blob/master/Check-sum-2012-05-15.spacefm-plugin.tar.gz
 Press "View raw" to start download. "View raw" is a Github feature for not a text files.
 * File hashes - https://github.com/alvesev/spacefm-plugins/blob/master/checksum.md5
 
 Feedback/suggestions may be sent via e-mail. The address please see the in file README available with plugin, or right click on menu item of installed plugin and choose help.
 
-Synchronize directories 
+Alv's Synchronize directories 
 -----------------------
 This tool intended to be used as a launcher of an external utility for comparison of directories by content and with diving into subdirectories. See file README included with plugin in archive, or after installation use plugin help feature of SpaceFM.
 
@@ -275,7 +275,7 @@ This installation of Komparator4 may download several libraries and binaries as 
 * BASH - plugin is a shell script, it depends on Bourne again shell syntax.
 
 **Download:**
-* Plugin - https://github.com/alvesev/spacefm-plugins/blob/master/Synchronize-directories-2012-04-24.spacefm-plugin.tar.gz
+* Plugin - https://github.com/alvesev/spacefm-plugins/blob/master/Synchronize-directories-2012-05-15.spacefm-plugin.tar.gz
 Press "View raw" to start download. "View raw" is a Github feature for not a text files.
 * File hashes - https://github.com/alvesev/spacefm-plugins/blob/master/checksum.md5
 
