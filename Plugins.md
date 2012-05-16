@@ -275,7 +275,7 @@ This installation of Komparator4 may download several libraries and binaries as 
 * BASH - plugin is a shell script, it depends on Bourne again shell syntax.
 
 **Download:**
-* Plugin - https://github.com/alvesev/spacefm-plugins/blob/master/Synchronize-directories-2012-05-15.spacefm-plugin.tar.gz
+* Plugin - https://github.com/alvesev/spacefm-plugins/blob/d28528584075c1e7a905c3483ff3027cb95645a2/Synchronize-directories-2012-05-16.spacefm-plugin.tar.gz
 Press "View raw" to start download. "View raw" is a Github feature for not a text files.
 * File hashes - https://github.com/alvesev/spacefm-plugins/blob/master/checksum.md5
 
