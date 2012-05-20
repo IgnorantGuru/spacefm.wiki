@@ -280,3 +280,19 @@ Press "View raw" to start download. "View raw" is a Github feature for not a tex
 * File hashes - https://github.com/alvesev/spacefm-plugins/blob/master/checksum.md5
 
 Feedback/suggestions may be sent via e-mail. The address please see the in file README available with plugin, or right click on menu item of installed plugin and choose help.
+
+Alv's Multi rename 
+-----------------------
+This tool intended to be used as a launcher of an external utility for complex renaming of files - search and replace, enumerate...
+
+**Requirements:**
+* Krename - a GUI tool for files multi rename.
+* BASH - plugin is a shell script, it depends on Bourne again shell
+        syntax.
+
+**Download:**
+* Plugin - https://github.com/alvesev/spacefm-plugins/blob/322baf00477b8066338b9aecebd965db67e0769c/Multi-rename-2012-05-20.spacefm-plugin.tar.gz
+Press "View raw" to start download. "View raw" is a Github feature for not a text files.
+* File hashes - https://github.com/alvesev/spacefm-plugins/blob/master/checksum.md5
+
+Feedback/suggestions may be sent via e-mail. The address please see the in file README available with plugin, or right click on menu item of installed plugin and choose help.
