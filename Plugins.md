@@ -79,15 +79,13 @@ trile7's Batch Rename Plugin
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
-Cdemu Plugin
+Cdemu Plugin (v0.0.4 - 08 Jun 2012)
 ------------
 Mounts images with cdemu via right-click submenu. Checks for free cdemu-devices, so we can have multiple images mounted. "Umount ..." unmounts the image file(s) **and** unloads the cdemu-device(s). I have made "system" the default D-BUS type, you can change it via the submenu too.
 
-**Requirements:** cdemu, awk, sed, Xdialog/zenity
+**Requirements:** cdemu
 
-**Download:** [sourceforge tarball](https://sourceforge.net/projects/spacefm-cdemu) or [raw scripts on github] (https://github.com/hasufell/spacefm-cdemu-plugin)
-
-**Installation:** Extract the tarball and use the file **cdemu.spacefm-plugin.tar.gz** as a regular plugin-file. Alternatively just use the code-snippet from github.
+**Download:** [tarball](https://github.com/downloads/hasufell/spacefm-cdemu-plugin/cdemu.spacefm-plugin-0.0.4.tar.gz) or [source] (https://github.com/hasufell/spacefm-cdemu-plugin)
 
 ClamAV Scan
 -----------
