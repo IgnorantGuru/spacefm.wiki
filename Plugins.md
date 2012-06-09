@@ -87,6 +87,15 @@ Mounts images with cdemu via right-click submenu. Checks for free cdemu-devices,
 
 **Download:** [tarball](https://github.com/downloads/hasufell/spacefm-plugins/cdemu.spacefm-plugin-0.0.4.tar.gz) or [source] (https://github.com/hasufell/spacefm-plugins/tree/master/cdemu)
 
+Dropbox Plugin (v0.0.6 - 09 Jun 2012)
+------------
+Several dropbox options like "puburl to clipboard" or start and stop the daemon. This uses [a python script](http://linux.dropbox.com/packages/dropbox.py) that provides a cli interface to the dropbox daemon. Gentoo and Archlinux already include it.
+Check the README.
+
+**Requirements:** dropbox (daemon), dropbox-cli (optional, will be fetched otherwise)
+
+**Download:** [tarball](https://github.com/downloads/hasufell/spacefm-plugins/Dropbox.spacefm-plugin-0.0.6.tar.gz)
+
 ClamAV Scan
 -----------
 Scan the selected files/folders with ClamAV, the open source (GPL) antivirus engine.
