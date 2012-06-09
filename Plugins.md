@@ -83,6 +83,8 @@ Cdemu Plugin (v0.0.4 - 08 Jun 2012)
 ------------
 Mounts images with cdemu via right-click submenu. Checks for free cdemu-devices, so we can have multiple images mounted. "Umount ..." unmounts the image file(s) **and** unloads the cdemu-device(s). I have made "system" the default D-BUS type, you can change it via the submenu too.
 
+Post issues [here](https://github.com/hasufell/spacefm-plugins/issues).
+
 **Requirements:** cdemu
 
 **Download:** [tarball](https://github.com/downloads/hasufell/spacefm-plugins/cdemu.spacefm-plugin-0.0.4.tar.gz) or [source] (https://github.com/hasufell/spacefm-plugins/tree/master/cdemu)
@@ -91,6 +93,8 @@ Dropbox Plugin (v0.0.6 - 09 Jun 2012)
 ------------
 Several dropbox options like "puburl to clipboard" or start and stop the daemon. This uses [a python script](http://linux.dropbox.com/packages/dropbox.py) that provides a cli interface to the dropbox daemon. Gentoo and Archlinux already include it.
 Check the README.
+
+Post issues [here](https://github.com/hasufell/spacefm-plugins/issues).
 
 **Requirements:** dropbox (daemon), dropbox-cli (optional, will be fetched otherwise)
 
