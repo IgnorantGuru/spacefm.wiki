@@ -85,7 +85,7 @@ Mounts images with cdemu via right-click submenu. Checks for free cdemu-devices,
 
 **Requirements:** cdemu
 
-**Download:** [tarball](https://github.com/downloads/hasufell/spacefm-cdemu-plugin/cdemu.spacefm-plugin-0.0.4.tar.gz) or [source] (https://github.com/hasufell/spacefm-plugins/tree/master/cdemu)
+**Download:** [tarball](https://github.com/downloads/hasufell/spacefm-plugins/cdemu.spacefm-plugin-0.0.4.tar.gz) or [source] (https://github.com/hasufell/spacefm-plugins/tree/master/cdemu)
 
 ClamAV Scan
 -----------
