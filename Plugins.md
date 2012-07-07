@@ -218,6 +218,7 @@ trile7's Trash Plugin
 - Restore items from "trashcan"
 - Define maximum item size to move to "trashcan"
 - Empty "trashcan"
+- Support multiple partitions
 
 Recommendation:
 
