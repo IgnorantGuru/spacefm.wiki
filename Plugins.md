@@ -75,7 +75,7 @@ trile7's Batch Rename Plugin
 
 **Requirements:** coreutils
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [rename](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/batch-rename/rename)
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [rename](http://code.google.com/p/bashscripts/source/browse/trunk/rntools/rntools)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
@@ -142,7 +142,7 @@ trile7's Image Tools Plugin
 
 **Requirements:** Imagemagick
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [image format](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-format), [image info](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-info), [image to pdf](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-pdf), [image resize](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-resize), [image slideshow](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/slideshow), [set as wallpaper](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/wallpaper), and [rotate image](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/image-tools/image-rotate)
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [imgtools](http://code.google.com/p/bashscripts/source/browse/trunk/imgtools/imgtools)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
@@ -226,7 +226,7 @@ Recommendation:
 
 **Requirements:** coreutils
 
-**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [Trash](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash), [Trash restore](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-restore), [Trash empty](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-empty), [Trash open](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-open), and [Trash file info](http://code.google.com/p/bashscripts/source/browse/trunk/spacefm-plugin/trash/trash-fileinfo)
+**Download:** [tarball](http://code.google.com/p/bashscripts/downloads/list) or Scripts: [trash](http://code.google.com/p/bashscripts/source/browse/trash/trash)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
