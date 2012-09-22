@@ -308,3 +308,17 @@ Press "View raw" to start download. "View raw" is a Github feature for not a tex
 * File hashes - https://github.com/alvesev/spacefm-plugins/blob/master/checksum.md5
 
 Feedback/suggestions may be sent via e-mail. The address please see the in file README available with plugin, or right click on menu item of installed plugin and choose help.
+
+Mount SMB Share GUI 
+-------------------
+This plugin uses the new spacefm dialog features to query a smb server for share points and mount them.
+Usage is straight forward just install the plugin then click on it from the plugin menu enter an IP address and press 'Enter'  the drop down list will then be populated after querying the server, select a share, enter a username and password if needed and click 'Mount', unmount from the FM as normal.
+Last IP,username and password are stored ( password is in clear text ).
+See the README for email for bugs etc.
+
+**Requirements:**
+SpaceFM 0.8.0
+smbclient
+
+**Download:** 
+* Plugin - http://keithhedger.hostingsiteforfree.com/zips/MountSMB.spacefm-plugin.tar.gz
