@@ -317,8 +317,8 @@ Last IP,username and password are stored ( password is in clear text ).
 See the README for email for bugs etc.
 
 **Requirements:**
-SpaceFM 0.8.0
-smbclient
+* SpaceFM 0.8.0
+* smbclient
 
 **Download:** 
 * Plugin - http://keithhedger.hostingsiteforfree.com/zips/MountSMB.spacefm-plugin.tar.gz
