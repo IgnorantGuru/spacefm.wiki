@@ -309,7 +309,7 @@ Press "View raw" to start download. "View raw" is a Github feature for not a tex
 
 Feedback/suggestions may be sent via e-mail. The address please see the in file README available with plugin, or right click on menu item of installed plugin and choose help.
 
-Mount SMB/FTP Share GUI 
+Keith's Mount SMB/FTP Share GUI 
 -------------------
 This plugin uses the new spacefm dialog features to query a smb server for share points and mount them, or mounts an ftp share.
 Usage is straight forward just install the plugin then click on it from the plugin menu enter an IP address and press 'Enter'  the drop down list will then be populated ( if selecting 'FTP' the droplist is ignored and greyed out ) after querying the server, select a share, enter a username and password if needed and click 'Mount', unmount from the FM as normal.
@@ -321,5 +321,41 @@ See the README for email for bugs etc.
 * SpaceFM 0.8.0
 * smbclient
 * udevil 0.3.3
+
 **Download:** 
 * Plugin - http://keithhedger.hostingsiteforfree.com/zips/MountShare.spacefm-plugin.tar.gz
+
+Keith's Template Plugin
+-------------------
+A simple plugin that will create a template in the current folder from a list of template files stored in $HOME/Templates.
+
+Instructions For Use:
+
+Simply click on 'Templates' from the plugin menu, select a template file and click 'OK', a file will then be created in the current directory and named for the name of the template file with a numerical suffix if needed, suffix's from the template are not shown but will be added.
+
+Creating a Template:
+
+Create a file in the folder $HOME/Templates (create this folder if you need to), set any permissions, data etc that you may need in the file and save it.
+You may also create a file in the $HOME/Templates folder called ".extradata", ie this:
+
+@EMAIL@="ZZZ@XXX.co.uk"
+
+@MESSAGE@="This is a test"
+
+@DATE@=$(date)
+
+@USER@=$(whoami)
+
+Then any instances of "@EMAIL@" (for instance) will be converted to "ZZZ@XXX.co.uk" (without the quotes), any instance of "@USER@" would be replaced with the results of the "whoami" command, the .extradata file can hold as many placeholders as you wish or none at all, if the file does not exist no replacements will happen.
+
+A folder of example templates and an example .extradata file can be found here:
+http://keithhedger.hostingsiteforfree.com/zips/Templates
+
+See the README for email for bugs etc.
+
+**Requirements:**
+* SpaceFM 0.8.0
+
+**Download:**
+* Plugin - http://keithhedger.hostingsiteforfree.com/zips/Template.spacefm-plugin.tar.gz
+* Templates - http://keithhedger.hostingsiteforfree.com/zips/Templates
