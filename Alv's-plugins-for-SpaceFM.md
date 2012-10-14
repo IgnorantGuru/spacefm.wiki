@@ -1,9 +1,9 @@
 **Table of contents**
 -------------------
-* <a href="#Compare by content">Compare by content</a>
-* <a href="#Check sum">Check sum</a>
-* <a href="#Synchronize directories">Synchronize directories</a>
-* <a href="#Multi rename">Multi rename</a>
+* <a href="#Compare by content">Compare by content</a> - Compare files by their content.
+* <a href="#Check sum">Check sum</a> - Create and verify files check sums and hashes.
+* <a href="#Synchronize directories">Synchronize directories</a> - Compare and synchronise directories, including "by file content".
+* <a href="#Multi rename">Multi rename</a> - Rename multiply files using simple and complex rules.
 
 ***
 
