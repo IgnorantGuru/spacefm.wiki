@@ -24,7 +24,8 @@ Press "View raw" to start download. "View raw" is a Github feature for not a tex
 
 Feedback/suggestions may be sent via e-mail. The address please see the in file README available with plugin, or right click on menu item of installed plugin and choose help.
 
-## Alv's Check sum
+<a name="Check sum"></a>
+Check sum
 -------------------
 This is hash creator and checker for files. In fact this is a kind of launcher for external utilities. This one - MD5 calculator. You may duplicate (see SpaceFM manual and it's copy-paste ability for menu items) entries of this plugin menu, replace MD5 utilities with sha256, for example, and you'll get a tool for other hash types. It is in my plans to add more hash types but not now.
 
@@ -42,7 +43,8 @@ Press "View raw" to start download. "View raw" is a Github feature for not a tex
 
 Feedback/suggestions may be sent via e-mail. The address please see the in file README available with plugin, or right click on menu item of installed plugin and choose help.
 
-## Alv's Synchronize directories
+<a name="Synchronize directories"></a>
+Synchronize directories
 -----------------------
 This tool intended to be used as a launcher of an external utility for comparison of directories by content and with diving into subdirectories. See file README included with plugin in archive, or after installation use plugin help feature of SpaceFM.
 
@@ -61,8 +63,8 @@ Press "View raw" to start download. "View raw" is a Github feature for not a tex
 
 Feedback/suggestions may be sent via e-mail. The address please see the in file README available with plugin, or right click on menu item of installed plugin and choose help.
 
-<a name="Alv's Multi rename"></a>
-## Alv's Multi rename
+<a name="Multi rename"></a>
+Multi rename
 -----------------------
 This tool intended to be used as a launcher of an external utility for complex renaming of files - search and replace, enumerate...
 
