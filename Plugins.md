@@ -278,6 +278,8 @@ Creating a Template:
 Create a file in the folder $HOME/Templates (create this folder if you need to), set any permissions, data etc that you may need in the file and save it.
 You may also create a file in the $HOME/Templates folder called ".extradata", ie this:
 
+NEW - Now shows the filename to be used giving you the chance to alter it before creating the file.
+
 @EMAIL@="ZZZ@XXX.co.uk"
 
 @MESSAGE@="This is a test"
