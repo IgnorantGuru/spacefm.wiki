@@ -257,6 +257,8 @@ The plugin has been renamed to 'MountShare' so please uninstall the old 'MountSM
 Last IP,username,share and password are stored ( password is in clear text ).
 See the README for email for bugs etc.
 
+NEW - Updated to add a scan for smb servers on the local network ( requested ), servers can be selected from a drop-down list or the IP typed directly.
+
 **Requirements:**
 * SpaceFM 0.8.0
 * smbclient
@@ -278,7 +280,9 @@ Creating a Template:
 Create a file in the folder $HOME/Templates (create this folder if you need to), set any permissions, data etc that you may need in the file and save it.
 You may also create a file in the $HOME/Templates folder called ".extradata", ie this:
 
-NEW - Now shows the filename to be used giving you the chance to alter it before creating the file.
+Now shows the filename to be used giving you the chance to alter it before creating the file.
+
+UPDATED - Fix of minor bug when creating file in folder with spaces in the name.
 
 @EMAIL@="ZZZ@XXX.co.uk"
 
