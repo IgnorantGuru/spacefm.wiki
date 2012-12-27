@@ -318,5 +318,5 @@ The Burn Tools plugin allows SpaceFM to be used as a simple GUI burning app.  Wh
 * udevil
 * eject
 
-**Download:** [Burn-Tools.spacefm-plugin.tar.gz](http://spacefm.sourceforge.net/plugins/Burn-Tools.spacefm-plugin.tar.gz)
+**Download:** [Burn-Tools.spacefm-plugin.tar.gz](http://spacefm.sourceforge.net/plugins/Burn-Tools.spacefm-plugin.tar.gz) + [Burn-Tools.spacefm-plugin.tar.gz.sig](http://spacefm.sourceforge.net/plugins/Burn-Tools.spacefm-plugin.tar.gz.sig)
 
