@@ -305,3 +305,18 @@ See the README for email for bugs etc.
 **Download:**
 * Plugin - http://keithhedger.hostingsiteforfree.com/zips/Template.spacefm-plugin.tar.gz
 * Templates - http://keithhedger.hostingsiteforfree.com/zips/Templates
+
+<a id="ig-burn-tools"><a href="#ig-burn-tools">IgnorantGuru's Burn Tools</a></a>
+-------------------------
+The Burn Tools plugin allows SpaceFM to be used as a simple GUI burning app.  While it can be used as-is, it also allows you to easily customize burn commands and add additional functionality.  You are also free to release modified versions of this plugin under a new name.  [See README Instructions](http://spacefm.sourceforge.net/plugins/Burn-Tools-README) - [See Screenshot](http://spacefm.sourceforge.net/plugins/screenshot-burndisc.png)
+
+**Requirements:**
+* spacefm v0.8.3 or later
+* cdrecord OR cdrskin OR wodim         (OR customize your burn commands)
+<br>NOTE:  Use of the [genuine cdrtools](http://cdrecord.berlios.de/private/linux-dist.html) or cdrskin is recommended over wodim (cdrkit). 
+* mkisofs OR xorrisofs OR genisoimage  (OR customize your burn commands)
+* udevil
+* eject
+
+**Download:** [Burn-Tools.spacefm-plugin.tar.gz](http://spacefm.sourceforge.net/plugins/Burn-Tools.spacefm-plugin.tar.gz)
+
