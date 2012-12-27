@@ -5,7 +5,7 @@ The following is a list of plugins contributed by users of spacefm.
 
 [Read Plugin Installation Instructions](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html#plugins-install)
 
-**USE AT YOUR OWN RISK!** It is your responsibility to evaluate the safety and applicability to your purposes of all plugins here. To preview the contents of a plugin, extract the tar.gz file and open each file it contains in a text editor. Or, install or copy the plugin in SpaceFM and use Design Mode to see the command or script the plugin uses before running it.
+**USE AT YOUR OWN RISK!** It is your responsibility to evaluate the safety and applicability to your purposes of all plugins here. To preview the contents of a plugin, extract the tar.gz file and open each file it contains in a text editor. Or, install or copy the plugin in SpaceFM and use Design Mode to see the command or script the plugin uses before running it.  You can also review this page's [Edit History](https://github.com/IgnorantGuru/spacefm/wiki/Plugins/_history).
 
 ***Please contribute!*** If you've created a custom command in SpaceFM that you think others might find useful, you can export the command as a plugin, host the file somewhere (google [free file hosting](http://www.google.com/#&q=free+file+hosting)), and add a link to it below. Click Edit above to edit this page (just signup with github to edit this wiki).  Please copy/paste the Example Plugin entry below, then edit the copy to contain your plugin's details. Also, please give your plugin a descriptive name. Thanks for contributing!
 
