@@ -91,7 +91,7 @@ SpaceFM and udevil are included by default in this live rescue distro.
 See <a href="#deb">Debian</a>.
 
 
-###[VectorLinux](www.vectorlinux.com)
+###[VectorLinux](http://www.vectorlinux.com)
 SpaceFM test packages available.   [Links?]
 
 
