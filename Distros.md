@@ -46,7 +46,7 @@ SpaceFM Packages: [community] repository includes GTK3 [i686](http://www.archlin
 
 udevil Packages: [community] repository includes [i686](http://www.archlinux.org/packages/community/i686/udevil/) and [x86_64](http://www.archlinux.org/packages/community/x86_64/udevil/) packages, and the AUR provides [udevil-git](https://aur.archlinux.org/packages.php?ID=59463) (next branch).
 
-Forum: [SpaceFM - A Customizable File Manager](https://bbs.archlinux.org/viewtopic.php?id=133657&p=1)
+Forum: [SpaceFM - A Customizable File Manager](https://bbs.archlinux.org/viewtopic.php?id=133657&p=1) and [ udevil - mount without password](https://bbs.archlinux.org/viewtopic.php?id=142103&p=1)
 
 
 ###<a id="deb">[Debian](http://www.debian.org/)</a>
