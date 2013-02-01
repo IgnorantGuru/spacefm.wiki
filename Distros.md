@@ -26,6 +26,10 @@ Not based on any other distro, Foresight uses [SpaceFM](http://www.foresightlinu
 A live rescue CD distribution - installation not required.
 
 
+###[SliTaz](http://www.slitaz.org/)
+Includes [spacefm](http://pkgs.slitaz.org/search.sh?lang=C&object=Package&query=spacefm&submit=Search) and [udevil](http://pkgs.slitaz.org/search.sh?package=udevil) in its repositories [SpaceFM is slated to be its default file manager in the next release].
+
+
 ###[VSIDO](http://vsido.org/index.php)
 A Debian sid based distro.
 
@@ -77,10 +81,6 @@ Includes SpaceFM in its repositories.
 
 ###[Slackware](http://www.slackware.com)
 SlackBuilds.org includes [spacefm](http://slackbuilds.org/system/spacefm/) and [udevil](http://slackbuilds.org/system/udevil/).
-
-
-###[SliTaz](http://www.slitaz.org/)
-Includes [spacefm](http://pkgs.slitaz.org/search.sh?lang=C&object=Package&query=spacefm&submit=Search) and [udevil](http://pkgs.slitaz.org/search.sh?package=udevil) in its repositories.
 
 
 ###[SystemRescueCD](http://sysresccd.org/)
