@@ -8,5 +8,7 @@ The SpaceFM IRC channel is #spacefm on irc.freenode.net
 
 Wiki Contents
 -------------
-[User-Contributed Plugins](https://github.com/IgnorantGuru/spacefm/wiki/plugins/) - download and share plugins
+[SpaceFM & udevil On Distros](https://github.com/IgnorantGuru/spacefm/wiki/Distros) - Find or add packages, forum threads, and other info for your distro.
+
+[User-Contributed Plugins](https://github.com/IgnorantGuru/spacefm/wiki/plugins/) - Download and share plugins.
 
