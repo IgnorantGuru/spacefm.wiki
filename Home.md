@@ -12,3 +12,4 @@ Wiki Contents
 
 [User-Contributed Plugins](https://github.com/IgnorantGuru/spacefm/wiki/plugins/) - Download and share plugins.
 
+[Using Conky With SpaceFM Desktop Manager](https://github.com/IgnorantGuru/spacefm/wiki/Conky)
