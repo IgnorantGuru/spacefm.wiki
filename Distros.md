@@ -54,9 +54,7 @@ Forum: [SpaceFM - A Customizable File Manager](https://bbs.archlinux.org/viewtop
 
 
 ###<a id="deb">[Debian](http://www.debian.org/)</a>
-Official Debian packaging of SpaceFM is underway.  Additionally, self-building deb packages for all Debian-based distros (Lenny and later) are available in Downloads for [SpaceFM](https://github.com/IgnorantGuru/spacefm/tree/master/packages) and [udevil](https://github.com/IgnorantGuru/udevil/tree/master/packages) (to save a file, click on its filename and click 'View Raw'), and are also available in [the author's PPA](http://igurublog.wordpress.com/downloads/ppa/) as *spacefm*, *spacefm-gtk3*, *spacefm-hal*, and *udevil*.  These convenience deb packages contain the source code and require SpaceFM's build dependencies, and $TMPDIR (usually /tmp) must NOT be mounted noexec.
-
-Or easily build your own binary deb package from source using the instructions in the [README](https://github.com/IgnorantGuru/spacefm/blob/master/README).
+Please see the [SpaceFM Debian page](https://github.com/IgnorantGuru/spacefm/wiki/Debian).
 
 
 ###[Gentoo](http://www.gentoo.org)
@@ -88,7 +86,7 @@ SpaceFM and udevil are included by default in this live rescue distro.
 
 
 ###[Ubuntu](http://www.ubuntu.com)
-See <a href="#deb">Debian</a>.
+Please see the [SpaceFM Debian page](https://github.com/IgnorantGuru/spacefm/wiki/Debian).
 
 
 ###[VectorLinux](http://www.vectorlinux.com)
