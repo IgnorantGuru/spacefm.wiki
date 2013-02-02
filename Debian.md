@@ -1,0 +1,13 @@
+###Official Packages
+Official Debian packaging of SpaceFM and udevil is reportedly underway.  You can provide encouragement [here](http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=691811) and [here](http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=691812).
+
+###Self-Building Packages
+Additionally, self-building deb packages for all Debian-based distros (Lenny and later) are available in Downloads for [SpaceFM](https://github.com/IgnorantGuru/spacefm/tree/master/packages) and [udevil](https://github.com/IgnorantGuru/udevil/tree/master/packages) (to save a file, click on its filename and click 'View Raw'), and are also available via [the author's PPA](http://igurublog.wordpress.com/downloads/ppa/) as *spacefm*, *spacefm-gtk3*, *spacefm-hal*, and *udevil*.  These convenience deb packages contain the source code and require SpaceFM's build dependencies, and $TMPDIR (usually /tmp) must NOT be mounted noexec.
+
+###Build A Binary Package
+Or easily build your own binary deb package from source using the instructions in the [README](https://github.com/IgnorantGuru/spacefm/blob/master/README).
+
+###For Debian Squeeze
+If you have [trouble installing libgtk2.0-dev](https://sourceforge.net/p/spacefm/discussion/general/thread/a87420e9/?limit=50), you may need ([from Crunchbang forum](http://crunchbang.org/forums/viewtopic.php?pid=197523#p197523)):
+
+    sudo apt-get install -t squeeze-backports libgtk2.0-dev
