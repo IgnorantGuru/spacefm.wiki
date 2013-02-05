@@ -15,7 +15,7 @@ Please keep these lists in alphabetical order.
 
 
 ###[ArchPup](http://sourceforge.net/projects/archpup/)
-A minimalistic Puppy Linux variant built using Arch Linux packages.  [SpaceFM is slated to be the default file manager in the next release.]
+A minimalistic Puppy Linux variant built using Arch Linux packages.
 
 
 ###[Foresight](http://www.foresightlinux.se/wiki-en/index.php?title=Main_Page)
