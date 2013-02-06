@@ -12,3 +12,6 @@ If you have [trouble installing libgtk2.0-dev](https://sourceforge.net/p/spacefm
 
     sudo apt-get install -t squeeze-backports libgtk2.0-dev
 (<i>does this fix only apply when using Crunchbang backports?</i>)
+
+###Ubuntu
+Note some [Unity issues](https://github.com/IgnorantGuru/spacefm/issues/search?q=unity), most with workarounds.
