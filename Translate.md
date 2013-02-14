@@ -4,14 +4,24 @@ To help translate [SpaceFM](http://ignorantguru.github.com/spacefm/) or [udevil]
 
 You can use their online editor to translate strings a few at a time, or download/upload a po file.  Also see the [Transifex Translator Instructions](http://help.transifex.com/intro/translating.html#translating).  Thanks for contributing!
 
-    
+<center>
+<a target="_blank" style="text-decoration:none; color:black; font-size:66%" href="https://www.transifex.com/projects/p/spacefm/resource/spacefmpot_1/" 
+title="See more information on Transifex.com">Top Translations For SpaceFM<br/>
+<img border="0" src="https://www.transifex.com/projects/p/spacefm/resource/spacefmpot_1/chart/image_png"/></a>
+
+<a target="_blank" style="text-decoration:none; color:black; font-size:66%" href="https://www.transifex.com/projects/p/udevil/resource/udevilpot/" 
+title="See more information on Transifex.com">Top Translations For udevil<br/>
+<img border="0" src="https://www.transifex.com/projects/p/udevil/resource/udevilpot/chart/image_png"/></a>
+</center>
+
+<br>
 ##Design Mode Note
 
 Because of SpaceFM's [Design Mode](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html#designmode), updating the translation file on your system may not affect the names of menu items.  To test with a fresh translation, use a temporary new config directory:
 
     killall spacefm; rm -rf /tmp/spacefm-test; spacefm -c /tmp/spacefm-test
 
-
+<br>
 ##Manual Method Using A Text Editor (or poedit)
 
 Translating SpaceFM doesn't require any special tools - just a text editor.
