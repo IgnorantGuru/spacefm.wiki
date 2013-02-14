@@ -12,4 +12,6 @@ Wiki Contents
 
 [User-Contributed Plugins](https://github.com/IgnorantGuru/spacefm/wiki/plugins/) - Download and share plugins.
 
+[Translate](https://github.com/IgnorantGuru/spacefm/wiki/Translate) - Help translate SpaceFM and udevil.
+
 [Using Conky With SpaceFM Desktop Manager](https://github.com/IgnorantGuru/spacefm/wiki/Conky)
