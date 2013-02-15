@@ -1,23 +1,25 @@
 User-Contributed Plugins 
 ------------------------
 
-The following is a list of plugins contributed by users of spacefm.
+The following is a list of plugins contributed by users of the [SpaceFM](http://ignorantguru.github.com/spacefm/) file manager.
 
 [Read Plugin Installation Instructions](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html#plugins-install)
 
 **USE AT YOUR OWN RISK!** It is your responsibility to evaluate the safety and applicability to your purposes of all plugins here. To preview the contents of a plugin, extract the tar.gz file and open each file it contains in a text editor. Or, install or copy the plugin in SpaceFM and use Design Mode to see the command or script the plugin uses before running it.  You can also review this page's [Edit History](https://github.com/IgnorantGuru/spacefm/wiki/Plugins/_history).
 
-***Please contribute!*** If you've created a custom command in SpaceFM that you think others might find useful, you can export the command as a plugin, host the file somewhere (google [free file hosting](http://www.google.com/#&q=free+file+hosting)), and add a link to it below. Click Edit above to edit this page (just signup with github to edit this wiki).  Please copy/paste the Example Plugin entry below, then edit the copy to contain your plugin's details. Also, please give your plugin a descriptive name. Thanks for contributing!
+***Please contribute!*** If you've created a custom command in SpaceFM that you think others might find useful, you can export the command as a plugin, host the file somewhere (google [free file hosting](http://www.google.com/#&q=free+file+hosting)), and add an entry for it below. Click Edit above to edit this page (just signup with github to edit this wiki).  Please copy/paste the Example Plugin entry below, then edit the copy to contain your plugin's details. Also, please give your plugin a descriptive name. Thanks for contributing!
 
 -------------------
 
 Example Plugin Name 
 -------------------
-This is an example description of a plugin. Please copy this example entry, then edit this text to contain a short overview of the plugin's function - let us know exactly what it does, what purpose it's intended for, and how to contact the author (recommended). If you need more than a few lines, please include a link to a web page for this plugin, or you can add a page to this wiki for your plugin and link to it here.
+This is an example description of a plugin. Please copy this example entry, then edit this text to contain a short overview of the plugin's function - let us know exactly what it does, what purpose it's intended for, and how to contact the author (recommended). If you need more than a few lines, please include a link to a web page for this plugin, or you can add a page to this wiki for your plugin(s) and link to it here.
 
 **Requirements:** List any dependencies or other requirements of your plugin here
 
 **Download:** Provide a download link for your plugin file here. Please give the plugin file a unique filename which contains your nickname.
+
+
 
 trile7's Mount Tools Plugin 
 -------------------------------------
@@ -249,6 +251,12 @@ Alv's plugins
 
 Detailed descriptions and download links are available via the links above.
 
+
+IgnorantGuru's Plugins
+-------------------
+Please visit <a id="ig-burn-tools">[IgnorantGuru's SpaceFM Plugins](https://github.com/IgnorantGuru/spacefm-plugins/wiki)</a>.
+
+
 Keith's Mount SMB/FTP Share GUI 
 -------------------
 This plugin uses the new spacefm dialog features to query a smb server for share points and mount them, or mounts an ftp share.
@@ -306,17 +314,4 @@ See the README for email for bugs etc.
 * Plugin - http://keithhedger.hostingsiteforfree.com/zips/Template.spacefm-plugin.tar.gz
 * Templates - http://keithhedger.hostingsiteforfree.com/zips/Templates
 
-<a id="ig-burn-tools"><a href="#ig-burn-tools">IgnorantGuru's Burn Tools</a></a>
--------------------------
-The Burn Tools plugin allows SpaceFM to be used as a simple GUI burning app.  While it can be used as-is, it also allows you to easily customize burn commands and add additional functionality.  You are also free to release modified versions of this plugin under a new name.  [See README Instructions](http://spacefm.sourceforge.net/plugins/Burn-Tools-README) - [See Screenshot](http://spacefm.sourceforge.net/plugins/screenshot-burndisc.png)
-
-**Requirements:**
-* spacefm v0.8.3 or later
-* cdrecord OR cdrskin OR wodim         (OR customize your burn commands)
-<br>NOTE:  Use of the [genuine cdrtools](http://cdrecord.berlios.de/private/linux-dist.html) or cdrskin is recommended over wodim (cdrkit). 
-* mkisofs OR xorrisofs OR genisoimage  (OR customize your burn commands)
-* udevil
-* eject
-
-**Download:** [Burn-Tools.spacefm-plugin.tar.gz](http://spacefm.sourceforge.net/plugins/Burn-Tools.spacefm-plugin.tar.gz) + [Burn-Tools.spacefm-plugin.tar.gz.sig](http://spacefm.sourceforge.net/plugins/Burn-Tools.spacefm-plugin.tar.gz.sig) - Updated 2012-12-30 v0.5.1
 
