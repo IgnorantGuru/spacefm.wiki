@@ -15,3 +15,6 @@ If you have [trouble installing libgtk2.0-dev](https://sourceforge.net/p/spacefm
 
 ###Ubuntu
 Note some [Unity issues](https://github.com/IgnorantGuru/spacefm/issues/search?q=unity), most with workarounds.
+
+###Lubuntu
+[Mateusz Łukasik's PPA](https://launchpad.net/~mati75/+archive/lubuntu) provides SpaceFM packages.
