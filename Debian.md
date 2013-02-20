@@ -14,7 +14,18 @@ If you have [trouble installing libgtk2.0-dev](https://sourceforge.net/p/spacefm
 (<i>does this fix only apply when using Crunchbang backports?</i>)
 
 ###Ubuntu
-Note some [Unity issues](https://github.com/IgnorantGuru/spacefm/issues/search?q=unity), most with workarounds.
+<i>From [Issue #49](https://github.com/IgnorantGuru/spacefm/issues/49):</i>
+
+If you want to have the menus in view from the 'dash' launcher in Unity you need to do the following:
+
+    cp /usr/share/applications/spacefm.desktop ~/.local/share/applications/
+    gedit ~/.local/share/applications/spacefm.desktop
+
+Then edit the Exec= line in that file to:
+
+<pre><b>Exec=env UBUNTU_MENUPROXY= spacefm</b></pre>
+
+Note some other [Unity issues](https://github.com/IgnorantGuru/spacefm/issues/search?q=unity), most with workarounds.
 
 ###Lubuntu
 [Mateusz Łukasik's PPA](https://launchpad.net/~mati75/+archive/lubuntu) provides SpaceFM packages.
