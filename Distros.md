@@ -1,6 +1,6 @@
 ##SpaceFM & udevil On Distros
 
-This page lists distributions that use SpaceFM as their default file manager, or include SpaceFM or [udevil](http://ignorantguru.github.com/udevil/) in their repositories or have 3rd party packages available, and provides links to packages, forum threads, and other related info.
+This page lists distributions that use [SpaceFM](http://ignorantguru.github.com/spacefm/) as their default file manager, or include SpaceFM or [udevil](http://ignorantguru.github.com/udevil/) in their repositories or have 3rd party packages available, and provides links to packages, forum threads, and other related info.
 
 ***Please help maintain this page***  -  If your distro's information is missing or outdated, please double-check your facts and edit this page (just [sign up](https://github.com/signup) for a free github account to do so, which also lets you post bug reports).  You can also review this page's [history](https://github.com/IgnorantGuru/spacefm/wiki/Distros/_history).
 
