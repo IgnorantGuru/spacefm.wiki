@@ -325,3 +325,11 @@ The plugin was written by Serge Y. Stroobandt. To send the author feedback, plea
 **Requirements:** icedove, thunderbird, claws-mail ***or*** xdg-utils (the latter for other e-mail clients)
 
 **Download:** http://stroobandt.com/dev/spacefm/Attach.v1.0.spacefm-plugin.tar.gz
+
+Command line Plugin
+-------------------
+This plugin opens a command line window with a prompt in the current folder. The plugin was written by Serge Y. Stroobandt.
+
+**Requirements:** none
+
+**Download:** http://stroobandt.com/dev/spacefm/Command-line.spacefm-plugin.tar.gz
