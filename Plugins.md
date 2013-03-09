@@ -326,10 +326,10 @@ The plugin was written by Serge Y. Stroobandt. To send the author feedback, plea
 
 **Download:** http://stroobandt.com/dev/spacefm/Attach.v1.0.spacefm-plugin.tar.gz
 
-Command line Plugin
+Command Line Plugin
 -------------------
 This plugin opens a command line window with a prompt in the current folder. The plugin was written by Serge Y. Stroobandt.
 
 **Requirements:** none
 
-**Download:** http://stroobandt.com/dev/spacefm/Command-line.spacefm-plugin.tar.gz
+**Download:** http://stroobandt.com/dev/spacefm/Command-Line.spacefm-plugin.tar.gz
