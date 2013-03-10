@@ -334,10 +334,9 @@ This plugin opens a command line window with a prompt in the current folder. The
 
 **Download:** http://stroobandt.com/dev/spacefm/Command-Line.v1.1.spacefm-plugin.tar.gz
 
-Recent Folders Plugin v0.2
+Recent Folders Plugin v0.3
 -------------------
-When clicked, 
-the plugin shows a list of recently used folders. The selected folder will
+When clicked, the plugin shows a list of recently used folders. The selected folder will
 be opened in a new tab. Recent Folders also allows to manage the recently
 used list, hence avoiding clutter and providing privacy. Recent Folders aims
 at providing rapid context switching for the intense SpaceFM user.
@@ -346,4 +345,4 @@ The plugin was written by Serge Y. Stroobandt. To send the author feedback, plea
 
 **Requirements:** A desktop compliant with [XDG Recent File Spec 0.2](http://standards.freedesktop.org/recent-file-spec/recent-file-spec-latest.html) or the XFCE desktop
 
-**Download:** http://stroobandt.com/dev/spacefm/Recent-Folders.v0.2.spacefm-plugin.tar.gz
+**Download:** http://stroobandt.com/dev/spacefm/Recent-Folders.v0.3.spacefm-plugin.tar.gz
