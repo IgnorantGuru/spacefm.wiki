@@ -336,7 +336,7 @@ This plugin opens a command line window with a prompt in the current folder. The
 
 Recent Folders Plugin v0.2
 -------------------
-Recent Folders is a plugin for the SpaceFM file manager. When clicked, 
+When clicked, 
 the plugin shows a list of recently used folders. The selected folder will
 be opened in a new tab. Recent Folders also allows to manage the recently
 used list, hence avoiding clutter and providing privacy. Recent Folders aims
