@@ -324,7 +324,7 @@ The plugin was written by Serge Y. Stroobandt. To send the author feedback, plea
 
 **Requirements:** icedove, thunderbird, claws-mail ***or*** xdg-utils (the latter for other e-mail clients)
 
-**Download:** http://stroobandt.com/dev/spacefm/Attach.v1.0.spacefm-plugin.tar.gz
+**Download:** http://stroobandt.com/dev/spacefm/Attach-Files.v1.1.spacefm-plugin.tar.gz
 
 Command Line Plugin
 -------------------
@@ -332,4 +332,4 @@ This plugin opens a command line window with a prompt in the current folder. The
 
 **Requirements:** none
 
-**Download:** http://stroobandt.com/dev/spacefm/Command-Line.spacefm-plugin.tar.gz
+**Download:** http://stroobandt.com/dev/spacefm/Command-Line.v1.1.spacefm-plugin.tar.gz
