@@ -341,7 +341,7 @@ be opened in a new tab. Recent Folders also allows to manage the recently
 used list, hence avoiding clutter and providing privacy. Recent Folders aims
 at providing rapid context switching for the intense SpaceFM user.
 
-The plugin was written by Serge Y. Stroobandt. To send the author feedback, please, look up his e-mail address by right-clicking the Attach Files plugin > Command > Edit. Thank you.
+The plugin was written by Serge Y. Stroobandt. To send the author feedback, please, look up his e-mail address by right-clicking the Recent Folders plugin > Command > Edit. Thank you.
 
 **Requirements:** A desktop compliant with [XDG Recent File Spec 0.2](http://standards.freedesktop.org/recent-file-spec/recent-file-spec-latest.html) or the XFCE desktop
 
