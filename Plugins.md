@@ -316,11 +316,11 @@ See the README for email for bugs etc.
 * Plugin - http://keithhedger.hostingsiteforfree.com/zips/Template.spacefm-plugin.tar.gz
 * Templates - http://keithhedger.hostingsiteforfree.com/zips/Templates
 
-Attach Plugin
+Attach Files Plugin
 -------------------
 This plugin opens a compose window of your favourite e-mail application with the selected files attached. Works with a wide variety of e-mail clients.
 
-The plugin was written by Serge Y. Stroobandt. To send the author feedback, please, look up his e-mail address by right-clicking the Attach plugin > Command > Edit. Thank you.
+The plugin was written by Serge Y. Stroobandt. To send the author feedback, please, look up his e-mail address by right-clicking the Attach Files plugin > Command > Edit. Thank you.
 
 **Requirements:** icedove, thunderbird, claws-mail ***or*** xdg-utils (the latter for other e-mail clients)
 
