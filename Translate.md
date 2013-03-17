@@ -22,10 +22,14 @@ Because of SpaceFM's [Design Mode](http://ignorantguru.github.com/spacefm/spacef
     killall spacefm; rm -rf /tmp/spacefm-test; spacefm -c /tmp/spacefm-test
 
 <br>
+##Versions
+The pot files at Transifex reflect the latest builds of SpaceFM or udevil under development - their 'next' branches on github.  When testing translations, although not required, it's best to use the next branch of SpaceFM or udevil.  If you use an older program version, recently changed strings may differ and may not appear translated.  To test the next branch, see the BUILD NEXT instructions in the README files ([SpaceFM README](https://github.com/IgnorantGuru/spacefm/blob/master/README) or [udevil README](https://github.com/IgnorantGuru/udevil/blob/master/README)).
+
+<br>
 ##Manual Method Using A Text Editor (or poedit)
 
 Translating SpaceFM doesn't require any special tools - just a text editor.
-To create a translation of SpaceFM for your language, follow these steps.
+To create a translation of SpaceFM for your language without using Transifex, follow these steps:
     
 1)  Install build dependencies, download the SpaceFM source code tarball, and
     extract it (see README - BUILD).
