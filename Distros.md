@@ -14,12 +14,12 @@ Please keep these lists in alphabetical order.
 
 
 
+###[alphaOS](http://sourceforge.net/projects/alphaos/)
+Lightweight, portable and flexible operating system. Puppy Linux fork with everything compiled from scratch using custom spkg package manager and offering bleeding edge software.
+
+
 ###[ArchBang](http://archbang.org/)
 A lightweight Arch Linux system combined with the Openbox window manager.
-
-
-###[ArchPup](http://sourceforge.net/projects/archpup/)
-A minimalistic Puppy Linux variant built using Arch Linux packages.
 
 
 ###[Foresight](http://www.foresightlinux.se/wiki-en/index.php?title=Main_Page)
