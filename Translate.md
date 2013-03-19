@@ -1,8 +1,8 @@
 ##Transifex Method
 
-To help translate [SpaceFM](http://ignorantguru.github.com/spacefm/) or [udevil](http://ignorantguru.github.com/udevil/), so the GUI will appear fully in your language, just sign up for a free Transifex account, and visit the [SpaceFM](https://www.transifex.com/projects/p/spacefm/) or [udevil](https://www.transifex.com/projects/p/udevil/) projects at Transifex.  (Sometimes you have to reload those pages for all the languages to be listed.  If your language still isn't listed, you can add a new one.)
+To help translate [SpaceFM](http://ignorantguru.github.com/spacefm/) or [udevil](http://ignorantguru.github.com/udevil/), so the GUI will appear fully in your language, just sign up for a free Transifex account, and visit the [SpaceFM](https://www.transifex.com/projects/p/spacefm/) or [udevil](https://www.transifex.com/projects/p/udevil/) projects at Transifex.  (Sometimes you have to reload those pages for the most up-to-date information to be shown.)  If your language isn't listed, you can add a new one.
 
-You can use their online editor to translate strings a few at a time, or download/upload a po file.  Also see the [Transifex Translator Instructions](http://help.transifex.com/intro/translating.html#translating).  Thanks for contributing!
+You can use their online editor to translate strings a few at a time, or download/upload a po file.  Also see the [Transifex Translator Instructions](http://help.transifex.com/intro/translating.html#translating) and additional notes below.  Thanks for contributing!
 
 <center>
 <a target="_blank" style="text-decoration:none; color:black; font-size:66%" href="https://www.transifex.com/projects/p/spacefm/resource/spacefmpot_1/" 
