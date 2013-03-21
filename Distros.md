@@ -96,6 +96,8 @@ Please see the [SpaceFM Debian page](https://github.com/IgnorantGuru/spacefm/wik
 ###[VectorLinux](http://www.vectorlinux.com)
 SpaceFM test packages available.   [Links?]
 
+###[OpenPandora](http://openpandora.org/)
+SpaceFM is in the [software repo](http://repo.openpandora.org/?page=detail&app=spacefm-spacefm-20676).
 
 <br>
 ## Other Distros
