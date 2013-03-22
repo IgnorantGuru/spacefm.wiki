@@ -346,3 +346,12 @@ The plugin was written by Serge Y. Stroobandt. To send the author feedback, plea
 **Requirements:** A desktop compliant with [XDG Recent File Spec 0.2](http://standards.freedesktop.org/recent-file-spec/recent-file-spec-latest.html) or the XFCE desktop
 
 **Download:** http://stroobandt.com/dev/spacefm/Recent-Folders.v0.4.spacefm-plugin.tar.gz
+
+Viking 777's File and Directory Compare Plugins
+-------------------
+A couple of plugins that work with meld for file and directory comparisons. To use them first install meld then install the plugins. Open the twin pane view of Spacefm and highlight the files or folders you want to compare, one in each pane, then click on the relevant plugin, file or folder. Meld will open with the two files or two folders compared side by side. You could extend this plugin to add a three way compare if you wanted, simply by altering the command. Also if you don't want to install Meld you could use 'diff' instead, again by altering the command.
+**Requirements:** Meld
+
+**Download:** viking777's File compare plugin: http://www.fileswap.com/dl/tl6IuXsa52/
+              viking777's Directory compare plugin http://www.fileswap.com/dl/jyAv20XQbm/
+Use the slow download link. (it is not that slow).
