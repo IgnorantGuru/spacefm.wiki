@@ -65,6 +65,10 @@ Please see the [SpaceFM Debian page](https://github.com/IgnorantGuru/spacefm/wik
 Gentoo's portage tree includes <a href="http://packages.gentoo.org/package/x11-misc/spacefm">spacefm</a> (GTK2), a live ebuild (9999) for GTK3, and [udevil](http://packages.gentoo.org/package/sys-apps/udevil).
 
 
+###[OpenPandora](http://openpandora.org/)
+ARM-based handheld PDA/console. SpaceFM is in the [software repo](http://repo.openpandora.org/?page=detail&app=spacefm-spacefm-20676) - [testing thread](http://boards.openpandora.org/index.php/topic/12432-spacefm/?p=234343).
+
+
 ###[openSUSE](http://www.opensuse.org)
 [Multiple packages](http://software.opensuse.org/package/spacefm?search_term=spacefm) available.
 
@@ -95,9 +99,6 @@ Please see the [SpaceFM Debian page](https://github.com/IgnorantGuru/spacefm/wik
 
 ###[VectorLinux](http://www.vectorlinux.com)
 SpaceFM test packages available.   [Links?]
-
-###[OpenPandora](http://openpandora.org/)
-SpaceFM is in the [software repo](http://repo.openpandora.org/?page=detail&app=spacefm-spacefm-20676).
 
 <br>
 ## Other Distros
