@@ -355,3 +355,17 @@ A couple of plugins that work with meld for file and directory comparisons. To u
 **Download:** viking777's File compare plugin: http://www.fileswap.com/dl/tl6IuXsa52/
               viking777's Directory compare plugin http://www.fileswap.com/dl/jyAv20XQbm/
 Use the slow download link. (it is not that slow).
+
+
+Varios plugins de Spacefm en español
+-------------------------------------
+**Instrucciones:**
+En este sitio colocare varios plugins de necesarios y de uso cotidiano que les podrán servir de ejemplo en el uso de las cajas de diálogos y algunos comandos redirigidos. 
+
+En este lugar pondré plugins para convertir vídeos, renombrar ficheros y carpetas masivamente usando el comando “mv” y algunos truquitos, en fin para conocer más datos lean el fichero instrucciones que agregare e iré actualizando progresivamente. 
+
+Visiten la siguiente pagina y lean el fichero instrucciones que agregare más adelante:
+https://www.dropbox.com/sh/0i664w25zghhpky/zNySaTjomF
+
+Pueden Contactarme por correo electrónico:
+suretu@gmail.com
