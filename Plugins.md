@@ -360,7 +360,7 @@ Use the slow download link. (it is not that slow).
 Varios plugins de Spacefm en español
 -------------------------------------
 **Instrucciones:**
-En este sitio colocare varios plugins de necesarios y de uso cotidiano que les podrán servir de ejemplo en el uso de las cajas de diálogos y algunos comandos redirigidos. 
+En este sitio colocare varios plugins de uso cotidiano que les podrán servir de ejemplo en el uso de las cajas de diálogos.
 
 En este lugar pondré plugins para convertir vídeos, renombrar ficheros y carpetas masivamente usando el comando “mv” y algunos truquitos, en fin para conocer más datos lean el fichero instrucciones que agregare e iré actualizando progresivamente. 
 
