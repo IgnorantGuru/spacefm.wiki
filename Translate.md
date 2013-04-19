@@ -70,7 +70,8 @@ relating to your .po file and repeat step 6 until make is successful.
         rm -rf /tmp/spacefm-test
         spacefm --config-dir /tmp/spacefm-test
 
-NOTE:  Because of SpaceFM's design mode, your newly translated strings will
+NOTE (applies to SpaceFM < 0.9.0):
+Because of SpaceFM's design mode, your newly translated strings will
 only appear in menu item names when starting with a fresh config
 directory as shown above.
 
