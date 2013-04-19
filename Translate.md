@@ -17,7 +17,11 @@ title="See more information on Transifex.com">Top Translations For udevil<br/>
 <br>
 ##Design Mode Note
 
-Because of SpaceFM's [Design Mode](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html#designmode), updating the translation file on your system may not affect the names of menu items.  To test with a fresh translation, use a temporary new config directory:
+Because of SpaceFM's [Design Mode](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html#designmode), updating the translation file on your system may not affect the names of all menu items.
+
+**SpaceFM 0.9.0 and later:**  These versions of SpaceFM will show new translations for all menu items *except* those which the user has renamed.
+
+**SpaceFM 0.8.7 and earlier:**  These versions of SpaceFM will not show new translations for any menu items, unless you start with a fresh config.  To test a new translation, use a temporary new config directory:
 
     killall spacefm; rm -rf /tmp/spacefm-test; spacefm -c /tmp/spacefm-test
 
