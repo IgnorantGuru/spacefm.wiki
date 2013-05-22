@@ -15,7 +15,7 @@ Please keep these lists in alphabetical order.
 
 
 ###[alphaOS](http://sourceforge.net/projects/alphaos/)
-Lightweight, portable and flexible operating system. Puppy Linux fork with everything compiled from scratch using custom spkg package manager and offering bleeding edge software.
+Lightweight, portable and flexible operating system based on Arch and Puppy Linux.
 
 
 ###[ArchBang](http://archbang.org/)
