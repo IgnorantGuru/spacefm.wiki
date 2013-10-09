@@ -1,5 +1,5 @@
 ###Official Packages
-Official Debian packaging of SpaceFM and udevil is underway (currently spacefm is uploaded to mentors <a href="http://mentors.debian.net/package/spacefm">here</a> and udevil is <a href="http://mentors.debian.net/package/udevil">here</a>).  You can provide encouragement [here](http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=691811) and [here](http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=691812).
+Official Debian packaging of SpaceFM and udevil is underway (currently spacefm is uploaded to mentors <a href="http://mentors.debian.net/package/spacefm">here</a> and udevil is <a href="http://mentors.debian.net/package/udevil">here</a>).  You can provide encouragement [here](http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=691811) and [here](http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=691812).<br>
 SpaceFM is already available on Debian Testing.
 
 ###Self-Building Packages
