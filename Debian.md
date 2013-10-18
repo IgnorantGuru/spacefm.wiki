@@ -1,6 +1,7 @@
 ###Official Packages
-Official Debian packaging of SpaceFM and udevil is underway (currently spacefm is uploaded to mentors <a href="http://mentors.debian.net/package/spacefm">here</a> and udevil is <a href="http://mentors.debian.net/package/udevil">here</a>).  You can provide encouragement [here](http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=691811) and [here](http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=691812).<br>
-SpaceFM is already available on Debian Testing.
+Official packages for SpaceFM are now in [Debian's repositories](http://packages.debian.org/search?keywords=spacefm&searchon=names&suite=all&section=all) (currently in testing and unstable).  Use your normal package manager to install it.
+
+Packaging of udevil is underway (currently udevil is uploaded to mentors <a href="http://mentors.debian.net/package/udevil">here</a>).  You can provide encouragement [here](http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=691812).
 
 ###Self-Building Packages
 Additionally, self-building deb packages for all Debian-based distros (Lenny and later) are available in Downloads for [SpaceFM](https://github.com/IgnorantGuru/spacefm/tree/master/packages) and [udevil](https://github.com/IgnorantGuru/udevil/tree/master/packages) (to save a file, click on its filename and click 'View Raw'), and are also available via [the author's PPA](http://igurublog.wordpress.com/downloads/ppa/) as *spacefm*, *spacefm-gtk3*, *spacefm-hal*, and *udevil*.  These convenience deb packages contain the source code and require SpaceFM's build dependencies, and $TMPDIR (usually /tmp) must NOT be mounted noexec.
