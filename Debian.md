@@ -9,12 +9,6 @@ Additionally, self-building deb packages for all Debian-based distros (Lenny and
 ###Build A Binary Package
 Or easily build your own binary deb package from source using the instructions in the [README](https://github.com/IgnorantGuru/spacefm/blob/master/README).
 
-###For Debian Squeeze
-If you have [trouble installing libgtk2.0-dev](https://sourceforge.net/p/spacefm/discussion/general/thread/a87420e9/?limit=50), you may need ([from Crunchbang forum](http://crunchbang.org/forums/viewtopic.php?pid=197523#p197523)):
-
-    sudo apt-get install -t squeeze-backports libgtk2.0-dev
-(<i>does this fix only apply when using Crunchbang backports?</i>)
-
 ###Ubuntu
 [Mateusz Łukasik's Ubuntu PPA](https://launchpad.net/~mati75/+archive/spacefm) provides packages.  (Mateusz Łukasik is the official Debian packager for SpaceFM and udevil.)  Packages in this PPA also correct Unity issues.
 
@@ -33,3 +27,10 @@ Note some other [Unity issues](https://github.com/IgnorantGuru/spacefm/issues/se
 
 ###Lubuntu
 [Mateusz Łukasik's PPA](https://launchpad.net/~mati75/+archive/lubuntu) provides Lubuntu SpaceFM packages.
+
+###For Debian Squeeze
+If you have [trouble installing libgtk2.0-dev](https://sourceforge.net/p/spacefm/discussion/general/thread/a87420e9/?limit=50), you may need ([from Crunchbang forum](http://crunchbang.org/forums/viewtopic.php?pid=197523#p197523)):
+
+    sudo apt-get install -t squeeze-backports libgtk2.0-dev
+(<i>does this fix only apply when using Crunchbang backports?</i>)
+
