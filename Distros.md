@@ -94,7 +94,7 @@ SpaceFM and udevil are included by default in this live rescue distro.
 
 
 ###[Ubuntu](http://www.ubuntu.com)
-Please see the [SpaceFM Debian page](https://github.com/IgnorantGuru/spacefm/wiki/Debian).  Note some [Unity issues](https://github.com/IgnorantGuru/spacefm/issues/search?q=unity).
+Please see the [SpaceFM Debian page](https://github.com/IgnorantGuru/spacefm/wiki/Debian).
 
 
 ###[VectorLinux](http://www.vectorlinux.com)
