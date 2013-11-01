@@ -14,4 +14,6 @@ Wiki Contents
 
 [Translate](https://github.com/IgnorantGuru/spacefm/wiki/Translate) - Help translate SpaceFM and udevil.
 
+[Guidelines For Distributing Modifications](https://github.com/IgnorantGuru/spacefm/wiki/Modifications) - See here if you want to release significant amounts of or the full source to SpaceFM with your modifications.
+
 [Using Conky With SpaceFM Desktop Manager](https://github.com/IgnorantGuru/spacefm/wiki/Conky)
