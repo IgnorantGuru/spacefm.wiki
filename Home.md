@@ -12,8 +12,10 @@ Wiki Contents
 
 [User-Contributed Plugins](https://github.com/IgnorantGuru/spacefm/wiki/plugins/) - Download and share plugins.
 
+[Screenshots &amp; Screencasts](https://github.com/IgnorantGuru/spacefm/wiki/Screenshots) - Preview SpaceFM and watch videos of its use.
+
 [Translate](https://github.com/IgnorantGuru/spacefm/wiki/Translate) - Help translate SpaceFM and udevil.
 
-[Guidelines For Distributing Modifications](https://github.com/IgnorantGuru/spacefm/wiki/Guidelines-For-Distributing-Modifications) - See here if you want to release significant amounts of or the full source to SpaceFM with your modifications.
+[Guidelines For Distributing Modifications](https://github.com/IgnorantGuru/spacefm/wiki/Guidelines-For-Distributing-Modifications) - See here if you want to release modifications or forks of SpaceFM.
 
 [Using Conky With SpaceFM Desktop Manager](https://github.com/IgnorantGuru/spacefm/wiki/Conky)
