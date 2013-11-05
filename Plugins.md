@@ -261,8 +261,7 @@ Please visit <a id="ig-burn-tools">[IgnorantGuru's SpaceFM Plugins](https://gith
 
 Keith's Mount SMB/FTP Share GUI 
 -------------------
-This plugin uses the new spacefm dialog features to query a smb server for share points and mount them, or mounts an ftp share.
-Usage is straight forward just install the plugin then click on it from the plugin menu enter an IP address and press 'Enter'  the drop down list will then be populated ( if selecting 'FTP' the droplist is ignored and greyed out ) after querying the server, select a share, enter a username and password if needed and click 'Mount', unmount from the FM as normal.
+This plugin uses the new spacefm dialog features to query a smb server for share points and mount them, or mounts an ftp share [(watch screencast)](http://www.youtube.com/watch?v=nQl-md0YAhQ).  Usage is straight forward just install the plugin then click on it from the plugin menu enter an IP address and press 'Enter'  the drop down list will then be populated ( if selecting 'FTP' the droplist is ignored and greyed out ) after querying the server, select a share, enter a username and password if needed and click 'Mount', unmount from the FM as normal.
 The plugin has been renamed to 'MountShare' so please uninstall the old 'MountSMB' if needed.
 Last IP,username,share and password are stored ( password is in clear text ).
 See the README for email for bugs etc.
