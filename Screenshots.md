@@ -16,5 +16,5 @@ Please update this page with additional links.
 * [SpaceFM Review by Elijah Armageddon](http://www.youtube.com/watch?v=2LSOFf-zT8g) - Spacefm is a lightweird, extremely customizable, file manager.
 
 
-**Looking for more?**  [Search On YouTube for SpaceFM](http://www.youtube.com/results?search_query=spacefm)
+**Looking for more?**  [Search On YouTube for SpaceFM](http://www.youtube.com/results?search_query=spacefm+file+manager)
 
