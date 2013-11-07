@@ -9,8 +9,8 @@ For example:
 and in the '--version' string reported (e.g.):
 
     spacefm 0.9.0+
-    Modified by OmegaPhil <OmegaPhil+SpaceFM@gmail.com>
     GTK2 UDEV INOTIFY DESKTOP SNOTIFY
+    Modified by OmegaPhil <OmegaPhil+SpaceFM@gmail.com>
 
 Obviously this doesn't scale, but it ensures that users know your work isn't pure SpaceFM, and we know in case odd support requests come in.
 
