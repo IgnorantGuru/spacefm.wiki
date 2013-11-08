@@ -15,7 +15,7 @@ Please keep these lists in alphabetical order.
 
 
 ###[alphaOS](http://sourceforge.net/projects/alphaos/)
-Lightweight, portable and flexible operating system based on Arch and Puppy Linux.
+Lightweight, portable and flexible operating system based on Arch and Linux Live Kit.
 
 
 ###[ArchBang](http://archbang.org/)
