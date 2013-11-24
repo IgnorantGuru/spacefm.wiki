@@ -26,10 +26,6 @@ A lightweight Arch Linux system combined with the Openbox window manager.
 Not based on any other distro, Foresight uses [SpaceFM](http://www.foresightlinux.se/wiki-en/index.php?title=Spacefm).
 
 
-###[Parted Magic](http://partedmagic.com/doku.php)
-A live rescue CD distribution - installation not required.
-
-
 ###[SliTaz](http://www.slitaz.org/)
 Includes [spacefm](http://pkgs.slitaz.org/search.sh?lang=C&object=Package&query=spacefm&submit=Search) and [udevil](http://pkgs.slitaz.org/search.sh?package=udevil) in its repositories [SpaceFM is slated to be its default file manager in the next release].
 
