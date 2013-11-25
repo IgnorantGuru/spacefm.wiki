@@ -1,21 +1,21 @@
 User-Contributed Plugins 
 ------------------------
 
-The following is a list of plugins contributed by users of the [SpaceFM](http://ignorantguru.github.com/spacefm/) file manager.
+This page lists plugins contributed by developers and users of the [SpaceFM](http://ignorantguru.github.com/spacefm/) file manager.
 
-A way for users to share their custom commands was a common request among users of earlier incarnations of SpaceFM.  This wiki page for listing available plugins, and SpaceFM's ability to export and import custom commands as plugins, provides a start to this functionality.
+A way for users to share their custom commands was a common request among users of earlier incarnations of SpaceFM.  This wiki page listing available plugins, and SpaceFM's ability to export and import custom commands as plugins, provides a start to this functionality.
 
 [Read Plugin Installation Instructions](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html#plugins-install)
 
-**USE AT YOUR OWN RISK!** It is your responsibility to evaluate the safety and applicability to your purposes of all plugins here. To preview the contents of a plugin, extract the tar.gz file and open each file it contains in a text editor. Or, install or copy the plugin in SpaceFM and use Design Mode to see the command or script the plugin uses before running it.  You can also review this page's [Edit History](https://github.com/IgnorantGuru/spacefm/wiki/Plugins/_history).  Some of the plugins below are also included in some distros by default.
+**USE AT YOUR OWN RISK!** It is your responsibility to evaluate the safety and applicability to your purposes of all plugins here. To preview the contents of a plugin, extract the tar.gz file and open each file it contains in a text editor. Or, install or import the plugin in SpaceFM and use Design Mode to see the command or script the plugin uses before running it.  You can also review this page's [Edit History](https://github.com/IgnorantGuru/spacefm/wiki/Plugins/_history).  Some of the plugins below are also included in some distros by default.
 
-***Please contribute!*** If you've created a custom command in SpaceFM that you think others might find useful, you can [export the command as a plugin](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html#designmode-designmenu-export), host the file somewhere (google [free file hosting](http://www.google.com/#&q=free+file+hosting)), and add an entry for it below. Click Edit above to edit this page (just signup with github to edit this wiki).  Please copy/paste the Example Plugin entry below, then edit the copy to contain your plugin's details. Also, please give your plugin a descriptive name. Thanks for contributing!
+***Please contribute!*** If you've created a custom command in SpaceFM, you can [export the command as a plugin](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html#designmode-designmenu-export), host the file somewhere (google [free file hosting](http://www.google.com/#&q=free+file+hosting)), and add an entry for it below. Click Edit above to edit this page (just signup with github to edit this wiki).  Please copy/paste the Example Plugin entry below, then edit the copy to contain your plugin's details. Also, please give your plugin a descriptive name. Thanks for contributing!
 
 -------------------
 
 Example Plugin Name 
 -------------------
-This is an example description of a plugin. Please copy this example entry, then edit this text to contain a short overview of the plugin's function - let us know exactly what it does, what purpose it's intended for, and how to contact the author (recommended). If you need more than a few lines, please include a link to a web page for this plugin, or you can add a page to this wiki for your plugin(s) and link to it here.
+This is an example description of a plugin. Please copy this example entry, then edit this text to contain a short overview of the plugin's function - let us know exactly what it does, what purpose it's intended for, and how to contact the author (recommended). If you need more than a few lines, please include a link to a web page for this plugin, or you can add a page to this wiki for your plugin(s) and link to it.
 
 **Requirements:** List any dependencies or other requirements of your plugin here
 
@@ -254,9 +254,14 @@ Alv's plugins
 Detailed descriptions and download links are available via the links above.
 
 
-IgnorantGuru's Plugins
--------------------
-Please visit <a id="ig-burn-tools">[IgnorantGuru's SpaceFM Plugins](https://github.com/IgnorantGuru/spacefm-plugins/wiki)</a>.
+IgnorantGuru's Burn Tools
+-------------------------
+Allows SpaceFM to be used as a simple GUI burning app. While it can be used as-is, it also allows you to customize burn commands and add additional functionality.  [Screenshots](https://github.com/IgnorantGuru/spacefm-plugins/wiki/IG-Burn-Tools-Screenshots) - <a href="https://github.com/IgnorantGuru/spacefm-plugins/wiki#wiki-ig-burn-tools" target="_blank">More...</a>
+
+
+IgnorantGuru's Paste Into
+-------------------------
+Pastes clipboard files into a single selected folder, or else into the current folder. It is intended to replace or supplement SpaceFM's built-in Paste command.  <a href="https://github.com/IgnorantGuru/spacefm-plugins/wiki#wiki-ig-paste-into" target="_blank">More...</a>
 
 
 Keith's Mount SMB/FTP Share GUI 
@@ -368,3 +373,4 @@ https://www.dropbox.com/sh/0i664w25zghhpky/zNySaTjomF
 
 Pueden Contactarme por correo electrónico:
 suretu@gmail.com
+
