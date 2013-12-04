@@ -5,11 +5,11 @@ To help translate [SpaceFM](http://ignorantguru.github.com/spacefm/) or [udevil]
 You can use their online editor to translate strings a few at a time, or download/upload a po file.  Also see the [Transifex Translator Instructions](http://help.transifex.com/intro/translating.html#translating) and additional notes below.  Thanks for contributing!
 
 <center>
-<a target="_blank" style="text-decoration:none; color:black; font-size:66%" href="https://www.transifex.com/projects/p/spacefm/resource/spacefmpot_1/" 
+<a target="_blank" style="text-decoration:none; color:black; font-size:66%" href="https://www.transifex.com/projects/p/spacefm/" 
 title="See more information on Transifex.com">Top Translations For SpaceFM<br/>
 <img border="0" src="https://www.transifex.com/projects/p/spacefm/resource/spacefmpot_1/chart/image_png"/></a>
 
-<a target="_blank" style="text-decoration:none; color:black; font-size:66%" href="https://www.transifex.com/projects/p/udevil/resource/udevilpot/" 
+<a target="_blank" style="text-decoration:none; color:black; font-size:66%" href="https://www.transifex.com/projects/p/udevil/" 
 title="See more information on Transifex.com">Top Translations For udevil<br/>
 <img border="0" src="https://www.transifex.com/projects/p/udevil/resource/udevilpot/chart/image_png"/></a>
 </center>
