@@ -320,6 +320,7 @@ See the README for email for bugs etc.
 * Plugin - http://keithhedger.hostingsiteforfree.com/zips/Template.spacefm-plugin.tar.gz
 * Templates - http://keithhedger.hostingsiteforfree.com/zips/Templates
 
+
 Attach Files Plugin v1.1
 -------------------
 This plugin opens a compose window of your favourite e-mail application with the selected files attached. Works with a wide variety of e-mail clients.
@@ -330,13 +331,6 @@ The plugin was written by Serge Y. Stroobandt. To send the author feedback, plea
 
 **Download:** http://stroobandt.com/dev/spacefm/Attach-Files.v1.1.spacefm-plugin.tar.gz
 
-Command Line Plugin v1.1
--------------------
-This plugin opens a command line window with a prompt in the current folder. The plugin was written by Serge Y. Stroobandt.
-
-**Requirements:** none
-
-**Download:** http://stroobandt.com/dev/spacefm/Command-Line.v1.1.spacefm-plugin.tar.gz
 
 Recent Folders Plugin v0.4
 -------------------
@@ -350,6 +344,7 @@ The plugin was written by Serge Y. Stroobandt. To send the author feedback, plea
 **Requirements:** A desktop compliant with [XDG Recent File Spec 0.2](http://standards.freedesktop.org/recent-file-spec/recent-file-spec-latest.html) or the XFCE desktop
 
 **Download:** http://stroobandt.com/dev/spacefm/Recent-Folders.v0.4.spacefm-plugin.tar.gz
+
 
 Viking 777's File and Directory Compare Plugins
 -------------------
