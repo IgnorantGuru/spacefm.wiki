@@ -254,14 +254,15 @@ Alv's plugins
 Detailed descriptions and download links are available via the links above.
 
 
-IgnorantGuru's Burn Tools
--------------------------
-Allows SpaceFM to be used as a simple GUI burning app. While it can be used as-is, it also allows you to customize burn commands and add additional functionality.  [Screenshots](https://github.com/IgnorantGuru/spacefm-plugins/wiki/IG-Burn-Tools-Screenshots) - <a href="https://github.com/IgnorantGuru/spacefm-plugins/wiki#wiki-ig-burn-tools" target="_blank">More...</a>
+IgnorantGuru's Plugins
+----------------------
 
+* **<a href="https://github.com/IgnorantGuru/spacefm-plugins/wiki#wiki-ig-burn-tools" target="_blank">IG Burn Tools</a>** - Allows SpaceFM to be used as a **simple GUI burning app**. While it can be used as-is, it also allows you to customize burn commands and add additional functionality.  [Screenshots](https://github.com/IgnorantGuru/spacefm-plugins/wiki/IG-Burn-Tools-Screenshots)
 
-IgnorantGuru's Paste Into
--------------------------
-Pastes clipboard files into a single selected folder, or else into the current folder. It is intended to replace or supplement SpaceFM's built-in Paste command.  <a href="https://github.com/IgnorantGuru/spacefm-plugins/wiki#wiki-ig-paste-into" target="_blank">More...</a>
+* **<a href="https://github.com/IgnorantGuru/spacefm-plugins/wiki#wiki-ig-paste-into" target="_blank">IG Paste Into</a>** - **Pastes clipboard files into a single selected folder**, or else into the current folder. It is intended to replace or supplement SpaceFM's built-in Paste command.
+
+* **<a href="https://github.com/IgnorantGuru/spacefm-plugins/wiki#wiki-ig-spacetv" target="_blank">IG SpaceTV</a>** - **Ideal for an HTPC setup** or any media PC, SpaceTV allows you to play videos in fullscreen without a video player window, resuming videos from their last position and restoring volume and other settings per video.  It can also resume the last played video or prior videos.
+
 
 
 Keith's Mount SMB/FTP Share GUI 
