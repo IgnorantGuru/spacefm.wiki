@@ -290,6 +290,9 @@ NEW - Updated to add a scan for smb servers on the local network ( requested ), 
 * davfs2 1.4.7
 **Download:** 
 * Plugin - http://keithhedger.hostingsiteforfree.com/zips/MountShare.spacefm-plugin.tar.gz
+* Alternate Download https://googledrive.com/host/0B3Xh0P904QQhYUF1NTd5a1JpYWc
+
+Use wget https://googledrive.com/host/0B3Xh0P904QQhYUF1NTd5a1JpYWc -O MountShare.spacefm-plugin.tar.gz to download and rename
 
 Keith's Template Plugin
 -------------------
