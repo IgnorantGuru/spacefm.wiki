@@ -265,20 +265,29 @@ IgnorantGuru's Plugins
 
 
 
-Keith's Mount SMB/FTP Share GUI 
+Keith's Mount SMB/FTP/SSHFS/WebDAV Share GUI 
 -------------------
-This plugin uses the new spacefm dialog features to query a smb server for share points and mount them, or mounts an ftp share [(watch screencast)](http://www.youtube.com/watch?v=nQl-md0YAhQ).  Usage is straight forward just install the plugin then click on it from the plugin menu enter an IP address and press 'Enter'  the drop down list will then be populated ( if selecting 'FTP' the droplist is ignored and greyed out ) after querying the server, select a share, enter a username and password if needed and click 'Mount', unmount from the FM as normal.
+This plugin uses the new spacefm dialog features to query a smb server for share points and mount them, or mounts an ftp or WebDav share ( you need davfs2 installed you can get it here: http://download.savannah.gnu.org/releases/davfs2/davfs2-1.4.7.tar.gz ) you can also mount an sshfs share if you have ssh-fuse installed, you can get it here: http://downloads.sourceforge.net/fuse/sshfs-fuse-2.4.tar.gz
+
+[(watch screencast)](http://www.youtube.com/watch?v=nQl-md0YAhQ) <-- This needs updating.
+
+Usage is straight forward just install the plugin then click on it from the plugin menu enter an IP address and press 'Enter'  the drop down list will then be populated ( if selecting 'FTP',SSH or DAV the droplist is ignored and greyed out ) after querying the server, select a share, enter a username and password if needed and click 'Mount', unmount from the FM as normal.
 The plugin has been renamed to 'MountShare' so please uninstall the old 'MountSMB' if needed.
-Last IP,username,share and password are stored ( password is in clear text ).
+Last IP,username,share,port and password are stored ( password is in clear text ).
 See the README for email for bugs etc.
+
+You will have to modify the udevil.conf file, look for the allowed_options_sshfs line and add ", password_stdin" to the end of the line, !!!WARNING!!! the password is sent on the command line and so is not secure!"
+ 
+NEW - Added support for ssh and webdav also non standard port numbers.
 
 NEW - Updated to add a scan for smb servers on the local network ( requested ), servers can be selected from a drop-down list or the IP typed directly.
 
 **Requirements:**
-* SpaceFM 0.8.0
+* SpaceFM  0.9.3 ( May work with older releases down to 0.8.0 )
 * smbclient
 * udevil 0.3.3
-
+* sshfs-fuse 2.4
+* davfs2 1.4.7
 **Download:** 
 * Plugin - http://keithhedger.hostingsiteforfree.com/zips/MountShare.spacefm-plugin.tar.gz
 
