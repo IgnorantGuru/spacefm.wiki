@@ -269,7 +269,7 @@ Keith's Mount SMB/FTP/SSHFS/WebDAV Share GUI
 -------------------
 This plugin uses the new spacefm dialog features to query a smb server for share points and mount them, or mounts an ftp or WebDav share ( you need davfs2 installed you can get it here: http://download.savannah.gnu.org/releases/davfs2/davfs2-1.4.7.tar.gz ) you can also mount an sshfs share if you have ssh-fuse installed, you can get it here: http://downloads.sourceforge.net/fuse/sshfs-fuse-2.4.tar.gz
 
-[(watch screencast)](http://www.youtube.com/watch?v=nQl-md0YAhQ) <-- This needs updating.
+Featured in [this screencast](http://www.youtube.com/watch?v=aOFC5YRIPMA).  See also [screencast of prior version](http://www.youtube.com/watch?v=nQl-md0YAhQ).
 
 Usage is straight forward just install the plugin then click on it from the plugin menu enter an IP address and press 'Enter'  the drop down list will then be populated ( if selecting 'FTP',SSH or DAV the droplist is ignored and greyed out ) after querying the server, select a share, enter a username and password if needed and click 'Mount', unmount from the FM as normal.
 The plugin has been renamed to 'MountShare' so please uninstall the old 'MountSMB' if needed.
