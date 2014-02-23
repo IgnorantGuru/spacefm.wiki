@@ -14,7 +14,7 @@ This page collects info on init systems and methods for avoiding systemd.
 
 * * Docs http://nico.schotteli.us/papers/linux/howto/minit-howto/minit-howto-v0.2.2/minit-howto-v0.2.2.html
 
-* Ninit docs http://riemann.fmi.uni-sofia.bg/ninit/
+* Ninit docs http://riemann.fmi.uni-sofia.bg/ninit/ (tested via VirtualBox)
 * * Had to create /run/dbus manually, need to write up a service that takes the tmpfiles.d into account?
 
 * * How come there's no eth0? Probably forgot udev. Yup, that was the case. Huuurp.
