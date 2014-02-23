@@ -19,3 +19,5 @@ Wiki Contents
 [Guidelines For Distributing Modifications](https://github.com/IgnorantGuru/spacefm/wiki/Guidelines-For-Distributing-Modifications) - See here if you want to release modifications or forks of SpaceFM.
 
 [Using Conky With SpaceFM Desktop Manager](https://github.com/IgnorantGuru/spacefm/wiki/Conky)
+
+[Init Systems](https://github.com/IgnorantGuru/spacefm/wiki/Init-Systems) - Collects info on init systems and methods for avoiding systemd.
