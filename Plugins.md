@@ -368,6 +368,18 @@ A couple of plugins that work with meld for file and directory comparisons. To u
               viking777's Directory compare plugin http://www.fileswap.com/dl/jyAv20XQbm/
 Use the slow download link. (it is not that slow).
 
+Viking777 Chroot plugins.
+If, like me you have several distros installed, you probably want to keep them all up to date, but don't necessarily want to boot into every one to accomplish this. The answer to that problem (and many others) is chroot. You can do this from a terminal of course, but I find integrating the process into Spacefm to be a timesaver.
+
+The best place to put these plugins (there are two) is in the right click context menu of the Spacefm 'Devices' panel - the top left panel of the Spacefm window. This should eliminate any possibility of chrooting into the wrong distro (the plugin uses the %m variable for the device mount point so it will automatically select the mount point for the distro that you have right clicked). It runs as root - as far as I know you can't chroot as a normal user. 
+When you have imported the plugins right click the distro that you want to Chroot into (which must be mounted somewhere in your running distro, you can't chroot into a device address like /dev/sda4 for example) and click the "FullChroot" plugin. It will do what the title says, ie. perform a full chroot with /dev /dev/pts /proc and /sys bound to their counterparts on the running distro, it will then leave you with a terminal window in which you can carry out any updates or other commands you wish using the normal commands pertinent to the distro you are chrooted into. When you have finished either hit Ctl/d or type 'exit' to leave the chroot environment, press enter to close the terminal window, then right click the distro mount point again and this time select the 'ChrootUnmount' plugin. This will unmount the bound folders from the running distro. (If it doesn't work, you probably forgot to type 'exit' before closing the chroot terminal. You can check the processes have worked any time by simply running  the 'mount' command and seeing what is in there.
+
+There are no special requirements to use the plugin. 
+Download links: http://www.fileswap.com/dl/zuYef7B8uN/
+                http://www.fileswap.com/dl/tIPONj6yYb/
+
+The slow download link is fast enough for these files they are only a few hundred bytes.
+
 
 Varios plugins de Spacefm en español
 -------------------------------------
