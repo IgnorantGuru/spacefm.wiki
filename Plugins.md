@@ -368,7 +368,7 @@ A couple of plugins that work with meld for file and directory comparisons. To u
               viking777's Directory compare plugin http://www.fileswap.com/dl/jyAv20XQbm/
 Use the slow download link. (it is not that slow).
 
-Viking 777's chroot plugin
+Viking 777's chroot plugins
 
 If, like me you have several distros installed, you probably want to keep them all up to date, but don't necessarily want to boot into every one to accomplish this. The answer to that problem (and many others) is chroot. You can do this from a terminal of course, but I find integrating the process into Spacefm to be a timesaver.
 
@@ -377,8 +377,7 @@ When you have imported the plugins right click the distro that you want to Chroo
 
 There are no special requirements to use the plugin. 
 Download links: http://www.fileswap.com/dl/zuYef7B8uN/
-
-                http://www.fileswap.com/dl/tIPONj6yYb/
+http://www.fileswap.com/dl/tIPONj6yYb/
 
 The slow download link is fast enough for these files they are only a few hundred bytes.
 
