@@ -369,6 +369,7 @@ A couple of plugins that work with meld for file and directory comparisons. To u
 Use the slow download link. (it is not that slow).
 
 Viking 777's chroot plugin
+
 If, like me you have several distros installed, you probably want to keep them all up to date, but don't necessarily want to boot into every one to accomplish this. The answer to that problem (and many others) is chroot. You can do this from a terminal of course, but I find integrating the process into Spacefm to be a timesaver.
 
 The best place to put these plugins (there are two) is in the right click context menu of the Spacefm 'Devices' panel - the top left panel of the Spacefm window. This should eliminate any possibility of chrooting into the wrong distro (the plugin uses the %m variable for the device mount point so it will automatically select the mount point for the distro that you have right clicked). It runs as root - as far as I know you can't chroot as a normal user. 
@@ -376,6 +377,7 @@ When you have imported the plugins right click the distro that you want to Chroo
 
 There are no special requirements to use the plugin. 
 Download links: http://www.fileswap.com/dl/zuYef7B8uN/
+
                 http://www.fileswap.com/dl/tIPONj6yYb/
 
 The slow download link is fast enough for these files they are only a few hundred bytes.
