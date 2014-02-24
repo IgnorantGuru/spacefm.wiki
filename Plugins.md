@@ -369,6 +369,7 @@ A couple of plugins that work with meld for file and directory comparisons. To u
 Use the slow download link. (it is not that slow).
 
 Viking 777's chroot plugins
+-------------------
 
 If, like me you have several distros installed, you probably want to keep them all up to date, but don't necessarily want to boot into every one to accomplish this. The answer to that problem (and many others) is chroot. You can do this from a terminal of course, but I find integrating the process into Spacefm to be a timesaver.
 
