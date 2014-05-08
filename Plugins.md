@@ -277,10 +277,12 @@ Last IP,username,share,port and password are stored ( password is in clear text 
 See the README for email for bugs etc.
 
 You will have to modify the udevil.conf file, look for the allowed_options_sshfs line and add ", password_stdin" to the end of the line, !!!WARNING!!! the password is sent on the command line and so is not secure!"
- 
-NEW - Added support for ssh and webdav also non standard port numbers.
 
-NEW - Updated to add a scan for smb servers on the local network ( requested ), servers can be selected from a drop-down list or the IP typed directly.
+Minor UI bug fix and new alternate download link.
+ 
+Added support for ssh and webdav also non standard port numbers.
+
+Updated to add a scan for smb servers on the local network ( requested ), servers can be selected from a drop-down list or the IP typed directly.
 
 **Requirements:**
 * SpaceFM  0.9.3 ( May work with older releases down to 0.8.0 )
@@ -290,9 +292,7 @@ NEW - Updated to add a scan for smb servers on the local network ( requested ), 
 * davfs2 1.4.7
 **Download:** 
 * Plugin - http://keithhedger.hostingsiteforfree.com/zips/MountShare.spacefm-plugin.tar.gz
-* Alternate Download https://googledrive.com/host/0B3Xh0P904QQhYUF1NTd5a1JpYWc
-
-Use wget https://googledrive.com/host/0B3Xh0P904QQhYUF1NTd5a1JpYWc -O MountShare.spacefm-plugin.tar.gz to download and rename
+* Alternate Download https://dl.dropboxusercontent.com/s/t1qjy65k9aub6bd/MountShare.spacefm-plugin.tar.gz
 
 Keith's Template Plugin
 -------------------
