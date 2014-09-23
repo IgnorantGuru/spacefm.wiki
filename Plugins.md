@@ -120,7 +120,7 @@ Corbeille-SpaceFM is a trash plugin compliant with the [FreeDesktop.org Trash sp
 
 **Requirements:** `coreutils` (it should already be installed for most people)
 
-**Download:** [see the Corbeille-SpaceFM documentation online](http://www.jpfleury.net/en/software/corbeille-spacefm.php)
+**Download:** [see the Corbeille-SpaceFM documentation online](https://github.com/jpfleury/corbeille-spacefm)
 
 GPG Tools
 ---------
