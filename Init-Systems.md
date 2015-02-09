@@ -27,7 +27,15 @@ This page collects info on init systems and methods for avoiding systemd.
 
 * https://bbs.archlinux.org/viewtopic.php?id=152606 - haven't tried yet
 
-* http://smarden.org/runit/ - haven't tried yet nor checked maintenance activity
+* http://smarden.org/runit/ - works well, has lots of decumentation (not all of it is well written..) and is in use by Dragora Linux as its default init. Re-writing all of your init scripts is a bit of a chore...
+
+* * Docs designed for Linux-from-Scratch, but they have lots of examples, and explain things fairly well https://code.google.com/p/runit-for-lfs/
+
+* * http://wiki.gentoo.org/wiki/Runit
+
+* * reading through the man pages for runit, runsvdir, and runsvchdir is actually very helpful (for once!)
+
+* http://skarnet.org/software/s6/ - s6 init system
 
 * http://universe2.us/epoch.html - haven't tried yet, but like the initscripts forked by TZ86, it's still maintained up to the present
 
