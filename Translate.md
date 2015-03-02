@@ -7,7 +7,7 @@ You can use their online editor to translate strings a few at a time, or downloa
 <center>
 <a target="_blank" style="text-decoration:none; color:black; font-size:66%" href="https://www.transifex.com/projects/p/spacefm/" 
 title="See more information on Transifex.com">Top Translations For SpaceFM<br/>
-<img border="0" src="https://www.transifex.com/projects/p/spacefm/resource/spacefmpot_1/chart/image_png"/></a>
+<img border="0" src="https://www.transifex.com/projects/p/spacefm/resource/spacefmpot/chart/image_png"/></a>
 
 <a target="_blank" style="text-decoration:none; color:black; font-size:66%" href="https://www.transifex.com/projects/p/udevil/" 
 title="See more information on Transifex.com">Top Translations For udevil<br/>
