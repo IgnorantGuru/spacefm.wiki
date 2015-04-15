@@ -43,6 +43,10 @@ A Debian sid based distro.
 
 
 
+###[Alpine Linux](http://alpinelinux.org/)
+Packages available.
+
+
 ###[antiX](http://sourceforge.net/projects/antix-linux/)
 Base and full installations include SpaceFM and udevil by default.
 
