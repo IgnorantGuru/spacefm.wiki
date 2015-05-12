@@ -64,7 +64,7 @@ Please see the [SpaceFM Debian page](https://github.com/IgnorantGuru/spacefm/wik
 
 
 ###[Gentoo](http://www.gentoo.org)
-Gentoo's portage tree includes <a href="http://packages.gentoo.org/package/x11-misc/spacefm">spacefm</a> (GTK2), a live ebuild (9999) for GTK3, and [udevil](http://packages.gentoo.org/package/sys-apps/udevil).
+Gentoo's portage tree includes <a href="http://packages.gentoo.org/package/x11-misc/spacefm">spacefm</a> with GTK 2 and 3 support, and [udevil](http://packages.gentoo.org/package/sys-apps/udevil), with live ebuilds (9999) available for both.
 
 
 ###[OpenPandora](http://openpandora.org/)
