@@ -10,7 +10,7 @@ Additionally, self-building deb packages for all Debian-based distros (Lenny and
 Or easily build your own binary deb package from source using the instructions in the [README](https://github.com/IgnorantGuru/spacefm/blob/master/README).
 
 ###Ubuntu
-[Mateusz Łukasik's Ubuntu PPA](https://launchpad.net/~mati75/+archive/spacefm) provides packages.  (Mateusz Łukasik is the official Debian packager for SpaceFM and udevil.)  Packages in this PPA also correct Unity issues.
+[Mateusz Łukasik's Ubuntu PPA](https://launchpad.net/~mati75/+archive/spacefm) provides stable packages, and his [unstable PPA](https://code.launchpad.net/~mati75/+archive/ubuntu/spacefm-unstable) usually provides daily builds of SpaceFM's 'next' branch (rolling release).  (Mateusz Łukasik is the official Debian packager for SpaceFM and udevil.)  Packages in this PPA also correct Unity issues.
 
 <i>(OLD) From [Issue #49](https://github.com/IgnorantGuru/spacefm/issues/49):</i>
 
