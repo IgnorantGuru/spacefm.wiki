@@ -291,8 +291,8 @@ Updated to add a scan for smb servers on the local network ( requested ), server
 * sshfs-fuse 2.4
 * davfs2 1.4.7
 **Download:** 
-* Plugin - http://keithhedger.hostingsiteforfree.com/zips/MountShare.spacefm-plugin.tar.gz
-* Alternate Download https://dl.dropboxusercontent.com/s/t1qjy65k9aub6bd/MountShare.spacefm-plugin.tar.gz
+* Plugin - https://dl.dropboxusercontent.com/s/rdfk93j897aakz7/MountShare.spacefm-plugin.tar.gz
+* Alternate Download http://khapplications.darktech.org/zips/applications/MountShare.spacefm-plugin.tar.gz
 
 Keith's Template Plugin
 -------------------
@@ -330,8 +330,10 @@ See the README for email for bugs etc.
 * SpaceFM 0.8.0
 
 **Download:**
-* Plugin - http://keithhedger.hostingsiteforfree.com/zips/Template.spacefm-plugin.tar.gz
-* Templates - http://keithhedger.hostingsiteforfree.com/zips/Templates
+* Plugin - https://dl.dropboxusercontent.com/s/vum4q9vb8qilbf9/Template.spacefm-plugin.tar.gz
+* Alternate Download http://khapplications.darktech.org/zips/applications/Template.spacefm-plugin.tar.gz
+* Templates - https://www.dropbox.com/sh/eczplisx03omu99/AABZ_Ag69wqrxs1AfPYFyGp8a?dl=0
+* Alternate Templates http://khapplications.darktech.org/zips/Templates/
 
 
 Attach Files Plugin v1.1
