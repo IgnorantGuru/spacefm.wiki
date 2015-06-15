@@ -321,8 +321,7 @@ UPDATED - Fix of minor bug when creating file in folder with spaces in the name.
 
 Then any instances of "@EMAIL@" (for instance) will be converted to "ZZZ@XXX.co.uk" (without the quotes), any instance of "@USER@" would be replaced with the results of the "whoami" command, the .extradata file can hold as many placeholders as you wish or none at all, if the file does not exist no replacements will happen.
 
-A folder of example templates and an example .extradata file can be found here:
-http://keithhedger.hostingsiteforfree.com/zips/Templates
+A folder of example templates and an example .extradata file can be found below.
 
 See the README for email for bugs etc.
 
