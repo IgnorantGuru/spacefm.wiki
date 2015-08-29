@@ -3,11 +3,8 @@ Official packages for [spacefm](http://packages.debian.org/search?keywords=space
 
     apt-get install spacefm udevil
 
-###Self-Building Packages
-Additionally, self-building deb packages for all Debian-based distros (Lenny and later) are available in Downloads for [SpaceFM](https://github.com/IgnorantGuru/spacefm/tree/master/packages) and [udevil](https://github.com/IgnorantGuru/udevil/tree/master/packages) (to save a file, click on its filename and click 'View Raw'), and are also available via [the author's PPA](http://igurublog.wordpress.com/downloads/ppa/) as *spacefm*, *spacefm-gtk3*, *spacefm-hal*, and *udevil*.  These convenience deb packages contain the source code and require SpaceFM's build dependencies, and $TMPDIR (usually /tmp) must NOT be mounted noexec.  These packages are primarily provided for older versions of Debian.
-
 ###Build A Binary Package
-Or easily build your own binary deb package from source using the instructions in the [README](https://github.com/IgnorantGuru/spacefm/blob/master/README).
+Easily build your own binary deb package from source using the instructions in the [README](https://github.com/IgnorantGuru/spacefm/blob/master/README).
 
 ###Ubuntu
 [Mateusz Łukasik's Ubuntu PPA](https://launchpad.net/~mati75/+archive/spacefm) provides stable packages, and his [unstable PPA](https://code.launchpad.net/~mati75/+archive/ubuntu/spacefm-unstable) usually provides daily builds of SpaceFM's 'next' branch (rolling release).  (Mateusz Łukasik is the official Debian packager for SpaceFM and udevil.)  Packages in this PPA also correct Unity issues.
