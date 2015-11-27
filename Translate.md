@@ -15,6 +15,10 @@ title="See more information on Transifex.com">Top Translations For udevil<br/>
 </center>
 
 <br>
+##Versions
+The pot files at Transifex reflect the latest builds of SpaceFM or udevil under development - their 'alpha' or 'next' [branches on Github](http://ignorantguru.github.io/spacefm/#branch).  When testing translations, although not required, it's best to use the alpha (if available) or next branch of SpaceFM or udevil.  If you use an older program version, recently changed strings may differ and may not appear translated.  To test the alpha or next branch, see the README files ([SpaceFM README](https://github.com/IgnorantGuru/spacefm/blob/master/README) or [udevil README](https://github.com/IgnorantGuru/udevil/blob/master/README)), or use [SpaceFM's Net Installer](http://ignorantguru.github.io/spacefm/#installer).
+
+<br>
 ##Design Mode Note
 
 Because of SpaceFM's [Design Mode](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html#designmode), updating the translation file on your system may not affect the names of all menu items.
@@ -24,10 +28,6 @@ Because of SpaceFM's [Design Mode](http://ignorantguru.github.com/spacefm/spacef
 **SpaceFM 0.8.7 and earlier:**  These versions of SpaceFM will not show new translations for any menu items, unless you start with a fresh config.  To test a new translation, use a temporary new config directory:
 
     killall spacefm; rm -rf /tmp/spacefm-test; spacefm -c /tmp/spacefm-test
-
-<br>
-##Versions
-The pot files at Transifex reflect the latest builds of SpaceFM or udevil under development - their 'next' branches on github.  When testing translations, although not required, it's best to use the next branch of SpaceFM or udevil.  If you use an older program version, recently changed strings may differ and may not appear translated.  To test the next branch, see the BUILD NEXT instructions in the README files ([SpaceFM README](https://github.com/IgnorantGuru/spacefm/blob/master/README) or [udevil README](https://github.com/IgnorantGuru/udevil/blob/master/README)).
 
 <br>
 ##Manual Method Using A Text Editor (or poedit)
