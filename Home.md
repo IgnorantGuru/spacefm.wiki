@@ -2,7 +2,7 @@
 
 Feel free to add your SpaceFM-related pages and content to this wiki (just signup for a free github account to do so).
 
-Also check out the [Homepage](http://ignorantguru.github.com/spacefm/), [User's Manual](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html), and [Downloads](https://github.com/IgnorantGuru/spacefm/tree/master/packages).
+Also check out the [Homepage](http://ignorantguru.github.com/spacefm/), [User's Manual](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html), and [Downloads](http://ignorantguru.github.io/spacefm/#branch).
 
 The SpaceFM IRC channel is #spacefm on irc.freenode.net
 
