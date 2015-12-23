@@ -25,6 +25,9 @@ A lightweight Arch Linux system combined with the Openbox window manager.
 ###[Foresight](http://www.foresightlinux.se/wiki-en/index.php?title=Main_Page)
 Not based on any other distro, Foresight uses [SpaceFM](http://www.foresightlinux.se/wiki-en/index.php?title=Spacefm).
 
+###[Obarun](http://obarun.org/)
+A lightweight Arch based system under Runit without Systemd. 
+
 ###[PiBang](http://pibanglinux.org/)
 A Linux distribution for the Raspberry Pi. It is inspired by Crunchbang Linux, and based on Raspbian.
 
