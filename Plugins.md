@@ -45,7 +45,7 @@ trile7's Mount Tools Plugin
   Optional: sshfs - mount SSH
   Optional: curlftpfs - mount FTP
 
-**Download:** [tarball](https://github.com/tri1976/bashscripts) or Scripts: [mnttools](https://github.com/tri1976/bashscripts/mnttools)
+**Download:** [tarball](https://github.com/tri1976/bashscripts) or Scripts: [mnttools](https://github.com/tri1976/bashscripts/tree/master/mnttools)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
@@ -63,7 +63,7 @@ trile7's Advance Find Plugin
 
 **Requirements:** coreutils, sed
 
-**Download:** [tarball](https://github.com/tri1976/bashscripts) or Scripts: [findtools](https://github.com/tri1976/bashscripts/findtools)
+**Download:** [tarball](https://github.com/tri1976/bashscripts) or Scripts: [findtools](https://github.com/tri1976/bashscripts/tree/master/findtools)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
@@ -81,7 +81,7 @@ trile7's Batch Rename Plugin
 
 **Requirements:** coreutils
 
-**Download:** [tarball](https://github.com/tri1976/bashscripts) or Scripts: [rename](https://github.com/tri1976/bashscripts/rntools/rntools)
+**Download:** [tarball](https://github.com/tri1976/bashscripts) or Scripts: [rename](https://github.com/tri1976/bashscripts/tree/master/rntools/rntools)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
@@ -148,7 +148,7 @@ trile7's Image Tools Plugin
 
 **Requirements:** Imagemagick
 
-**Download:** [tarball](https://github.com/tri1976/bashscripts) or Scripts: [imgtools](https://github.com/tri1976/bashscripts/imgtools/imgtools)
+**Download:** [tarball](https://github.com/tri1976/bashscripts) or Scripts: [imgtools](https://github.com/tri1976/bashscripts/tree/master/imgtools/imgtools)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
@@ -161,7 +161,7 @@ trile7's Open with Plugin
 
 **Requirements:** [dmenu](http://tools.suckless.org/dmenu)
 
-**Download:** [tarball](https://github.com/tri1976/bashscripts) or Script: [Open with](https://github.com/tri1976/bashscripts/spacefm-plugin/open-with/open-with)
+**Download:** [tarball](https://github.com/tri1976/bashscripts) or Script: [Open with](https://github.com/tri1976/bashscripts/tree/master/spacefm-plugin/open-with/open-with)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
@@ -177,7 +177,7 @@ trile7's PDF Tools Plugin
 
 **Requirements:** ghostscript
 
-**Download:** [tarball](https://github.com/tri1976/bashscripts) or Script: [pdf merge](https://github.com/tri1976/bashscripts/spacefm-plugin/pdf-tools/pdf-merge), [pdf split](https://github.com/tri1976/bashscripts/spacefm-plugin/pdf-tools/pdf-split), [pdf extract](https://github.com/tri1976/bashscripts/spacefm-plugin/pdf-tools/pdf-extract), [pdf to jpg](https://github.com/tri1976/bashscripts/spacefm-plugin/pdf-tools/pdf-jpg), and [pdf to text](https://github.com/tri1976/bashscripts/spacefm-plugin/pdf-tools/pdf-text)
+**Download:** [tarball](https://github.com/tri1976/bashscripts) or Script: [pdf merge](https://github.com/tri1976/bashscripts/tree/master/spacefm-plugin/pdf-tools/pdf-merge), [pdf split](https://github.com/tri1976/bashscripts/tree/master/spacefm-plugin/pdf-tools/pdf-split), [pdf extract](https://github.com/tri1976/bashscripts/tree/master/spacefm-plugin/pdf-tools/pdf-extract), [pdf to jpg](https://github.com/tri1976/bashscripts/tree/master/spacefm-plugin/pdf-tools/pdf-jpg), and [pdf to text](https://github.com/tri1976/bashscripts/tree/master/spacefm-plugin/pdf-tools/pdf-text)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
@@ -212,7 +212,7 @@ trile7's Share via HTTP Server Plugin
 
 **Requirements:** [quickserve](http://xyne.archlinux.ca/projects/quickserve), python3, python2, or [webfs](http://linux.bytesex.org/misc/webfs.html)
 
-**Download:** [tarball](https://github.com/tri1976/bashscripts) or Scripts: [Share](https://github.com/tri1976/bashscripts/spacefm-plugin/share-via-http-server/share-via-http-server), [Share open](https://github.com/tri1976/bashscripts/spacefm-plugin/share-via-http-server/open-sharefolder)
+**Download:** [tarball](https://github.com/tri1976/bashscripts) or Scripts: [Share](https://github.com/tri1976/bashscripts/tree/master/spacefm-plugin/share-via-http-server/share-via-http-server), [Share open](https://github.com/tri1976/bashscripts/tree/master/spacefm-plugin/share-via-http-server/open-sharefolder)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
