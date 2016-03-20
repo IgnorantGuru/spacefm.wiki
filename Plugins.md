@@ -265,6 +265,8 @@ IgnorantGuru's Plugins
 
 * **<a href="https://github.com/IgnorantGuru/spacefm-plugins/wiki#wiki-ig-spacetv" target="_blank">IG SpaceTV</a>** - **Ideal for an HTPC setup** or any media PC, SpaceTV allows you to play videos in fullscreen without a video player window, resuming videos from their last position and restoring volume and other settings per video.  It can also resume the last played video or prior videos.
 
+* **<a href="https://github.com/IgnorantGuru/spacefm-plugins/wiki#ig-example-application" target="_blank">IG Example Application</a>** - Demonstrates one method of controlling SpaceFM Dialog from a script using a main loop, effectively making a small application.
+
 
 
 Keith's Mount SMB/FTP/SSHFS/WebDAV Share GUI 
