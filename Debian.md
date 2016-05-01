@@ -31,9 +31,3 @@ Note some other [Unity issues](https://github.com/IgnorantGuru/spacefm/issues/se
 ###Lubuntu
 [Mateusz Łukasik's PPA](https://launchpad.net/~mati75/+archive/lubuntu) provides Lubuntu SpaceFM packages.
 
-###For Debian Squeeze
-If you have [trouble installing libgtk2.0-dev](https://sourceforge.net/p/spacefm/discussion/general/thread/a87420e9/?limit=50), you may need ([from Crunchbang forum](http://crunchbang.org/forums/viewtopic.php?pid=197523#p197523)):
-
-    sudo apt-get install -t squeeze-backports libgtk2.0-dev
-(<i>does this fix only apply when using Crunchbang backports?</i>)
-
