@@ -339,7 +339,7 @@ See the README for email for bugs etc.
 * Alternate Templates http://khapplications.darktech.org/zips/Templates/
 
 
-Attach Files Plugin v1.2
+Attach Files Plugin v1.2.1
 -------------------
 This plugin opens a compose window of your favourite e-mail application with the selected files attached. Works with a wide variety of e-mail clients. (Tries to start mail clients in the order you can find under _Requirements_.)
 
@@ -347,7 +347,7 @@ The plugin was written by Serge Y. Stroobandtand and modified by Alexander Stieb
 
 **Requirements:** icedove, thunderbird, claws-mail ***or*** xdg-utils (the latter for other e-mail clients)
 
-**Download:** https://github.com/Jaleks/SpaceFM/blob/master/plugins/Attach-Files.v1.2.spacefm-plugin.tar.gz 
+**Download:** https://github.com/Jaleks/SpaceFM/blob/master/plugins/Attach-Files.v1.2.1.spacefm-plugin.tar.gz 
 (former version: http://stroobandt.com/dev/spacefm/Attach-Files.v1.1.spacefm-plugin.tar.gz)
 
 
