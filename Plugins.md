@@ -432,7 +432,7 @@ _status_
 status of whole working directory or selected files
 
 
-**Requirements:** `subversion` should obviously be installed, also `bash` is used
+**Requirements:** subversion should obviously be installed, also used: bash, coreutils, findutils, grep, sed 
 
 **Download:** https://github.com/Jaleks/SpaceFM/blob/master/plugins/Subversion.0.1.spacefm-plugin.tar.gz
 
