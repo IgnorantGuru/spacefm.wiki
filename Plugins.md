@@ -403,7 +403,7 @@ Pueden Contactarme por correo electrónico:
 suretu@gmail.com
 
 
-Jaleks' Subversion Plugin v0.1 
+Jaleks' Subversion Plugin v0.2 
 -------------------
 Basic subversion commands as SpaceFM plugin:
 
@@ -434,5 +434,5 @@ status of whole working directory or selected files
 
 **Requirements:** subversion should obviously be installed, also used: bash, coreutils, findutils, grep, sed 
 
-**Download:** https://github.com/Jaleks/SpaceFM/blob/master/plugins/Subversion.0.1.spacefm-plugin.tar.gz
+**Download:** https://github.com/Jaleks/SpaceFM/blob/master/plugins/Subversion.0.2.spacefm-plugin.tar.gz
 
