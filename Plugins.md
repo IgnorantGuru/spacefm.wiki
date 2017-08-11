@@ -402,37 +402,3 @@ https://www.dropbox.com/sh/0i664w25zghhpky/zNySaTjomF
 Pueden Contactarme por correo electrónico:
 suretu@gmail.com
 
-
-Jaleks' Subversion Plugin v0.2 
--------------------
-Basic subversion commands as SpaceFM plugin:
-
-_update_
-
-just updates from remote
-
-_commit_
-
-commits whole working directory or selected files. Also asks to add unversioned files before comitting
-
-_add_
-
-adds selected files (command not available if nothing is selected)
-
-_diff (PREV)_
-
-diffs working directory or selected entry to previous version (tries to use meld or kdiff3 for single selection)
-
-_log_
-
-log of working directory or selected item  (command not available if more than one entry is selected)
-
-_status_
-
-status of whole working directory or selected files
-
-
-**Requirements:** subversion should obviously be installed, also used: bash, coreutils, findutils, grep, sed 
-
-**Download:** https://github.com/Jaleks/SpaceFM/blob/master/plugins/Subversion.0.2.spacefm-plugin.tar.gz
-
