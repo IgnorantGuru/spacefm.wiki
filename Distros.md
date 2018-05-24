@@ -60,6 +60,9 @@ Please see the [SpaceFM Debian page](https://github.com/IgnorantGuru/spacefm/wik
 ### [Gentoo](http://www.gentoo.org)
 Gentoo's portage tree includes <a href="http://packages.gentoo.org/package/x11-misc/spacefm">spacefm</a> with GTK 2 and 3 support, and [udevil](http://packages.gentoo.org/package/sys-apps/udevil), with live ebuilds (9999) available for both.
 
+### [Linux Mint](https://www.linuxmint.com/)
+SpaceFM is in the default repository at least from Linux Mint 18.3 Cinnamon Edition onwards (both GTK2 and GTK3 version). Just use Synaptic or any other package manager to install it.
+
 
 ### [OpenPandora](http://openpandora.org/)
 ARM-based handheld PDA/console. SpaceFM is in the [software repo](http://repo.openpandora.org/?page=detail&app=spacefm-spacefm-20676) - [testing thread](http://boards.openpandora.org/index.php/topic/12432-spacefm/?p=234343).
