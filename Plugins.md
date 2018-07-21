@@ -193,16 +193,6 @@ Feedback/suggestions to fabertawe, please see the README for contact details and
 
 **Update:** v.1.10 03-Apr-12 - major overhaul, new features, user configurable options, better error handling.
 
-Send via Bluetooth
-------------------
-Sends the selected files via bluetooth to the target device.
-
-**Requirements:** blueman-sendto (part of blueman package)
-
-**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/Send-via-Bluetooth.spacefm-plugin.tar.xz)
-
-Feedback/suggestions to fabertawe, please see the README for contact details and further info.
-
 trile7's Share via HTTP Server Plugin 
 -------------------------------------
 **Feature:**
@@ -235,16 +225,6 @@ Recommendation:
 **Download:** [tarball](https://github.com/tri1976/bashscripts) or Scripts: [trash](http://code.google.com/p/bashscripts/source/browse/trash/trash)
 
 Please send feedback to trile7 at gmail dot com. Thanks.
-
-Video Convert to
-----------------
-Convert to a number of handy formats such as MP4 for mobile phone, Xvid and DVD compliant MPG.
-
-**Requirements:** mencoder, ffmpeg
-
-**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/Video-Convert-to.spacefm-plugin.tar.xz)
-
-Feedback/suggestions to fabertawe, please see the README for contact details and further info.
 
 Alv's plugins
 -------------------
