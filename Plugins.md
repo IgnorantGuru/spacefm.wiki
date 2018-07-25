@@ -112,7 +112,7 @@ Scan the selected files/folders with ClamAV, the open source (GPL) antivirus eng
 
 **Requirements:** clamav
 
-**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/ClamAV-Scan.spacefm-plugin.tar.xz)
+**Download:** [tarball](https://www.dpb.org.uk/spacefm-plugins/ClamAV-Scan.spacefm-plugin.tar.gz)
 
 Feedback/suggestions to fabertawe, please see the README for contact details and further info.
 
