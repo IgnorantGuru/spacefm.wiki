@@ -417,3 +417,14 @@ status of whole working directory or selected files
 **Download:** https://github.com/Jaleks/SpaceFM/blob/master/plugins/Subversion.0.3.spacefm-plugin.tar.gz?raw=true
 
 (Source: https://github.com/Jaleks/SpaceFM/tree/master/plugins/Subversion)
+
+
+db-inf plugin collection
+-------------------
+I exported the lot of my spacefm plugins. Some are commented in English, most in Dutch.
+
+Ik heb m'n hele verzameling spacefm plugins op github gezet. De meeste zijn in het Nederlands beschreven,  sommige in het Engels, en de simpelste andere niet.
+
+**Requirements:** mostly none
+
+**Download:** [db-inf's spacefm plugins](https://github.com/db-inf/spacefm-plugins).
