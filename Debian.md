@@ -1,13 +1,7 @@
 ###Official Packages
 Official packages for [spacefm](http://packages.debian.org/search?keywords=spacefm&searchon=names&suite=all&section=all) and [udevil](https://packages.debian.org/search?keywords=udevil&searchon=names&suite=all&section=all) are available in Debian's stable, testing and unstable repositories.  Use your package manager to install them.  For example:
 
-    sudo apt-get install spacefm udevil
-
-To make SpaceFM default file manager:
-
-```
-xdg-mime default spacefm.desktop inode/directory
-```
+    apt-get install spacefm udevil
 
 ### Rolling Release Packages
 [Mateusz Łukasik's Unstable PPA](https://code.launchpad.net/~mati75/+archive/ubuntu/spacefm-unstable) provides daily builds of SpaceFM's 'next' branch, which is the rolling release version.  (Mateusz Łukasik is the official Debian packager for SpaceFM and udevil.)
