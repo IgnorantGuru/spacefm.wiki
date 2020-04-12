@@ -427,4 +427,4 @@ Ik heb m'n hele verzameling spacefm plugins op github gezet. De meeste zijn in h
 
 **Requirements:** mostly none
 
-**Download:** [db-inf's spacefm plugins](https://github.com/db-inf/spacefm-plugins).
+**Download:** [db-inf's spacefm plugins on GitHub](https://github.com/db-inf/spacefm-plugins).
