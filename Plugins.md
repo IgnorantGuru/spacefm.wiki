@@ -323,15 +323,15 @@ Attach Files Plugin v1.1
 -------------------
 This plugin is for use with the GTK2 version of _SpaceFM_ only.
 
-This plugin opens a compose window of your favourite e-mail application with the selected files attached. Works with a wide variety of e-mail clients. (Tries to start mail clients in the order you can find under _Requirements_.)
+This plugin opens a compose window of your favourite e-mail application with the selected files attached. This works with a wide variety of e-mail clients. (The plugin tries to start e-mail clients in the order found under _Requirements_.)
 
-The plugin was written by Serge Y. Stroobandtand and modified by Alexander Stiebing. To send the author(s) feedback, please, look up the contact info by right-clicking the Attach Files plugin > Command > Edit. Thank you.
+The plugin was written by Serge Y. Stroobandt. To send the author(s) feedback, please, look up the contact info by right-clicking the _Attach Files_ plugin > Command > Edit. Thank you.
 
 **Requirements:** icedove, thunderbird, claws-mail ***or*** xdg-utils (the latter for other e-mail clients)
 
 **Download:** https://stroobandt.com/dev/spacefm/Attach-Files.v1.1.spacefm-plugin.tar.gz
 
-**Note:** A further development seems to be no longer available, see https://github.com/Jaleks/SpaceFM/blob/master/plugins/Attach-Files.v1.2.1.spacefm-plugin.tar.gz 
+**Note:** A further development by Alexander Stiebing seems to be no longer available. Look for it at https://github.com/Jaleks/SpaceFM/blob/master/plugins/Attach-Files.v1.2.1.spacefm-plugin.tar.gz 
 
 
 Recent Folders Plugin v0.4
