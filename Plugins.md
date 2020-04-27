@@ -321,11 +321,11 @@ See the README for email for bugs etc.
 
 Attach Files Plugin v1.1
 -------------------
-This plugin is for use with the GTK2 version of _SpaceFM_ only.
+This plugin is for use with the GTK2 version of _SpaceFM_ only. There are currently no plans to port it to GTK3.
 
-This plugin opens a compose window of your favourite e-mail application with the selected files attached. This works with a wide variety of e-mail clients. (The plugin tries to start e-mail clients in the order found under _Requirements_.)
+This plugin opens a compose window of your favourite e-mail application with the selected files attached. This works with a wide variety of e-mail clients. In fact, the plugin tries to start e-mail clients in the order found under _Requirements_.
 
-The plugin was written by Serge Y. Stroobandt. To send the author(s) feedback, please, look up the contact info by right-clicking the _Attach Files_ plugin > Command > Edit. Thank you.
+The plugin was written by Serge Y. Stroobandt. To send the author feedback, please, look up the contact info by right-clicking the _Attach Files_ plugin ` > Command > Edit`. Thank you.
 
 **Requirements:** icedove, thunderbird, claws-mail ***or*** xdg-utils (the latter for other e-mail clients)
 
@@ -336,7 +336,7 @@ The plugin was written by Serge Y. Stroobandt. To send the author(s) feedback, p
 
 Recent Folders Plugin v0.4
 -------------------
-This plugin is for use with the GTK2 version of _SpaceFM_ only.
+This plugin is for use with the GTK2 version of _SpaceFM_ only. There are currently no plans to port it to GTK3.
 
 When clicked, the plugin shows a list of folders in which the recently used files are located. Selecting a folder will be open the folder in a new tab. _Recent Folders_ also allows to clear the recently
 used list, hence avoiding clutter and providing additional privacy. _Recent Folders_ aims
