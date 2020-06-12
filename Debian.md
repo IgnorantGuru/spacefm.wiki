@@ -9,10 +9,10 @@ Official packages for [spacefm](http://packages.debian.org/search?keywords=space
 ### Net Installer
 SpaceFM's [net installer](http://ignorantguru.github.io/spacefm/#installer) may be used to automatically download, build and install any version or branch of SpaceFM.  You just need to install the listed build dependencies.  The net installer can upgrade any already installed version of SpaceFM.  To revert to the official Debian package, just reinstall it.
 
-###Build A Binary Package
+### Build A Binary Package
 Easily build your own binary deb package from source using the instructions in [README-DEBIAN](https://raw.githubusercontent.com/IgnorantGuru/spacefm/next/distros/debian/README-DEBIAN).
 
-###Ubuntu
+### Ubuntu
 [Mateusz Łukasik's Ubuntu PPA](https://launchpad.net/~mati75/+archive/spacefm) provides stable packages.  (Mateusz Łukasik is the official Debian packager for SpaceFM and udevil.)  Packages in this PPA also correct Unity issues.
 
 <i>(OLD) From [Issue #49](https://github.com/IgnorantGuru/spacefm/issues/49):</i>
@@ -28,6 +28,6 @@ Then edit the Exec= line in that file to:
 
 Note some other [Unity issues](https://github.com/IgnorantGuru/spacefm/issues/search?q=unity), most with workarounds or they're fixed in the PPA above.
 
-###Lubuntu
+### Lubuntu
 [Mateusz Łukasik's PPA](https://launchpad.net/~mati75/+archive/lubuntu) provides Lubuntu SpaceFM packages.
 
