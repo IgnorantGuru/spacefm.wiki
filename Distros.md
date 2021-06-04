@@ -60,6 +60,12 @@ Please see the [SpaceFM Debian page](https://github.com/IgnorantGuru/spacefm/wik
 ### [Gentoo](http://www.gentoo.org)
 Gentoo's portage tree includes <a href="http://packages.gentoo.org/package/x11-misc/spacefm">spacefm</a> with GTK 2 and 3 support, and [udevil](http://packages.gentoo.org/package/sys-apps/udevil), with live ebuilds (9999) available for both.
 
+### [Guix](https://guix.gnu.org)
+
+[SpaceFM](https://guix.gnu.org/en/packages/spacefm-1.0.6/) and [uDevil](https://guix.gnu.org/en/packages/udevil-0.4.4/) are available in Guix's official channel.
+
+`guix install spacefm` and/or `guix install udevil`
+
 ### [Linux Mint](https://www.linuxmint.com/)
 SpaceFM is in the default repository at least from Linux Mint 18.3 Cinnamon Edition onwards (both GTK2 and GTK3 version). Just use Synaptic or any other package manager to install it.
 
