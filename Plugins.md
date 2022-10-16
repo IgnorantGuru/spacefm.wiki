@@ -269,7 +269,7 @@ Added support for ssh and webdav also non standard port numbers.
 Updated to add a scan for smb servers on the local network ( requested ), servers can be selected from a drop-down list or the IP typed directly.
 
 **Requirements:**
-* SpaceFM  0.9.3 ( May work with older releases down to 0.8.0 )
+* SpaceFM  1.0.6 ( May work with older releases down to 0.8.0 )
 * smbclient
 * udevil 0.3.3
 * sshfs-fuse 2.4
@@ -309,7 +309,7 @@ A folder of example templates and an example .extradata file can be found below.
 See the README for email for bugs etc.
 
 **Requirements:**
-* SpaceFM 0.8.0
+* SpaceFM 1.0.6
 
 **Download:**
 * Plugin - https://github.com/KeithDHedger/SpaceFM-Plugins
