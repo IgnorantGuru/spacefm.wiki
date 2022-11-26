@@ -327,7 +327,7 @@ The plugin was written by Serge Y. Stroobandt. To send the author feedback, plea
 
 **Download:** https://stroobandt.com/dev/spacefm/Attach-Files.v1.1.spacefm-plugin.tar.gz
 
-**Note:** A further development by Alexander Stiebing seems to be no longer available. Look for it at https://github.com/Jaleks/SpaceFM/blob/master/plugins/Attach-Files.v1.2.1.spacefm-plugin.tar.gz 
+A further development is available https://github.com/jalsti/SpaceFM/blob/main/plugins/Attach-Files.v1.2.1.spacefm-plugin.tar.gz?raw=true ( "Fixes for Claws Mail attachements and xdg-email multi attachements")
 
 
 Recent Folders Plugin v0.4
@@ -383,7 +383,7 @@ Pueden Contactarme por correo electrónico:
 suretu@gmail.com
 
 
-Jaleks' Subversion Plugin v0.3
+Subversion Plugin v0.3
 -------------------
 Basic subversion commands as SpaceFM plugin:
 
@@ -414,9 +414,9 @@ status of whole working directory or selected files
 
 **Requirements:** subversion should obviously be installed, also used: bash, coreutils, findutils, mktemp, grep, sed
 
-**Download:** https://github.com/Jaleks/SpaceFM/blob/master/plugins/Subversion.0.3.spacefm-plugin.tar.gz?raw=true
+**Download:** https://github.com/jalsti/SpaceFM/blob/main/plugins/Subversion.0.3.spacefm-plugin.tar.gz?raw=true
 
-(Source: https://github.com/Jaleks/SpaceFM/tree/master/plugins/Subversion)
+(Source: https://github.com/jalsti/SpaceFM/tree/master/plugins/Subversion)
 
 
 db-inf plugin collection
