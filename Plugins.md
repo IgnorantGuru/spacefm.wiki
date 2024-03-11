@@ -181,18 +181,6 @@ trile7's PDF Tools Plugin
 
 Please send feedback to trile7 at gmail dot com. Thanks.
 
-Rename
-------
-A renaming plugin for files/folders with three options - to add a count or to add or remove extensions.
-
-**Requirements:** sed. Runs in a terminal and prompts for input.
-
-**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/Rename-1.10.spacefm-plugin.tar.xz)
-
-Feedback/suggestions to fabertawe, please see the README for contact details and further info.
-
-**Update:** v.1.10 03-Apr-12 - major overhaul, new features, user configurable options, better error handling.
-
 trile7's Share via HTTP Server Plugin 
 -------------------------------------
 **Feature:**
