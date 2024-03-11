@@ -130,7 +130,7 @@ Encrypt/decrypt the selected files/folders with gpg.
 
 **Requirements:** an already existing gpg/gpg2 environment with a default key.
 
-**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/GPG-Tools.spacefm-plugin.tar.xz)
+**Download:** [tarball](http://www.dpb.org.uk/spacefm-plugins/GPG-Tools.spacefm-plugin.tar.gz)
 
 Feedback/suggestions to fabertawe, please see the README for contact details and further info.
 
