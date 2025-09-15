@@ -1,23 +1,26 @@
-**Welcome to the [SpaceFM Wiki](https://github.com/IgnorantGuru/spacefm/wiki/)**
+# The SpaceFM Wiki
 
-Feel free to add your SpaceFM-related pages and content to this wiki (just signup for a free github account to do so).
+<br />
 
-Also check out the [Homepage](http://ignorantguru.github.com/spacefm/), [User's Manual](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html), and [Downloads](http://ignorantguru.github.io/spacefm/#branch).
+**Welcome!** Feel free to add your SpaceFM-related pages and content to this wiki (just [signup](https://github.com/signup) for a free GitHub account to do so).
 
-The SpaceFM IRC channel is #spacefm on irc.freenode.net
+<br />
 
-Wiki Contents
--------------
-[SpaceFM & udevil On Distros](https://github.com/IgnorantGuru/spacefm/wiki/Distros) - Find or add packages, forum threads, and other info for your distro.
+[![SpaceFM logo](https://github.com/user-attachments/assets/e833fca2-4026-4790-986c-a2e921440a29)](https://ignorantguru.github.io/spacefm/ "Visit the SpaceFM official website")
 
-[User-Contributed Plugins](https://github.com/IgnorantGuru/spacefm/wiki/plugins/) - Download and share plugins.
+## Useful links
 
-[Screenshots &amp; Screencasts](https://github.com/IgnorantGuru/spacefm/wiki/Screenshots) - Preview SpaceFM and watch videos of its use.
+- [**Homepage**](https://ignorantguru.github.io/spacefm/)
+- [**User's Manual**](http://ignorantguru.github.io/spacefm/spacefm-manual-en.html)
+- [**Downloads**](https://ignorantguru.github.io/spacefm/#branch)
+- [**#spacefm** IRC channel](https://web.libera.chat/#spacefm "IRC web client") on Libera.Chat
 
-[Translate](https://github.com/IgnorantGuru/spacefm/wiki/Translate) - Help translate SpaceFM and udevil.
+## Table of Contents
 
-[Guidelines For Distributing Modifications](https://github.com/IgnorantGuru/spacefm/wiki/Guidelines-For-Distributing-Modifications) - See here if you want to release modifications or forks of SpaceFM.
-
-[Using Conky With SpaceFM Desktop Manager](https://github.com/IgnorantGuru/spacefm/wiki/Conky)
-
-[Init Systems](https://github.com/IgnorantGuru/spacefm/wiki/Init-Systems) - Collects info on init systems and methods for avoiding systemd.
+- [Distribution packages](https://github.com/IgnorantGuru/spacefm/wiki/Distros) – Find or add packages, forum threads, and other info
+- [Community plugins](https://github.com/IgnorantGuru/spacefm/wiki/plugins) – Download and share plugins
+- [Screenshots &amp; screencasts](https://github.com/IgnorantGuru/spacefm/wiki/Screenshots) – Preview SpaceFM and see it in use
+- [Localization (l10n)](https://github.com/IgnorantGuru/spacefm/wiki/Translate) – Help translate SpaceFM and udevil
+- [Distributing modifications](https://github.com/IgnorantGuru/spacefm/wiki/Guidelines-For-Distributing-Modifications) – Guidelines for distributing modifications or forks of SpaceFM
+- [Conky integration](https://github.com/IgnorantGuru/spacefm/wiki/Conky)
+- [Init systems](https://github.com/IgnorantGuru/spacefm/wiki/Init-Systems) – Information on init systems and methods for avoiding Systemd
