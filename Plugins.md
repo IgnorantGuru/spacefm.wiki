@@ -7,7 +7,7 @@ A way for users to share their custom commands was a common request among users 
 
 UPDATE: As of version 1.0.3, SpaceFM can also export and import **handler plugins**, which may also be shared on this page.
 
-[Read Plugin Installation Instructions](http://ignorantguru.github.com/spacefm/spacefm-manual-en.html#plugins-install)
+[Read Plugin Installation Instructions](http://ignorantguru.github.io/spacefm/spacefm-manual-en.html#plugins-install)
 
 **USE AT YOUR OWN RISK!** It is your responsibility to evaluate the safety and applicability to your purposes of all plugins here. To preview the contents of a plugin, extract the tar.gz file and open each file it contains in a text editor. Or, install or import the plugin in SpaceFM and use Design Mode to see the command or script the plugin uses before running it.  You can also review this page's [Edit History](https://github.com/IgnorantGuru/spacefm/wiki/Plugins/_history).  Some of the plugins below are also included in some distros by default.
 
